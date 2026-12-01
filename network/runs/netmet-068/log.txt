@@ -1,0 +1,34 @@
+[.Rprofile] detectCores -> 5 so enableWGCNAThreads picks 4: ok
+[2026-12-01T04:21:15] === netmet-068 starting ===
+Allowing parallel execution with up to 4 working processes.
+[2026-12-01T04:21:17] 12368 genes | pools ctrl=234 nol=74 lit=152
+[2026-12-01T04:21:18] allocating 6 counters of 12368^2 integers (3.67 GB) ...
+[2026-12-01T04:22:06] draw 1 of 20 done
+[2026-12-01T04:22:51] draw 2 of 20 done
+[2026-12-01T04:23:35] draw 3 of 20 done
+[2026-12-01T04:24:20] draw 4 of 20 done
+[2026-12-01T04:25:06] draw 5 of 20 done
+[2026-12-01T04:25:51] draw 6 of 20 done
+[2026-12-01T04:26:36] draw 7 of 20 done
+[2026-12-01T04:27:21] draw 8 of 20 done
+[2026-12-01T04:28:06] draw 9 of 20 done
+[2026-12-01T04:28:51] draw 10 of 20 done
+[2026-12-01T04:29:36] draw 11 of 20 done
+[2026-12-01T04:30:21] draw 12 of 20 done
+[2026-12-01T04:31:07] draw 13 of 20 done
+[2026-12-01T04:31:53] draw 14 of 20 done
+[2026-12-01T04:32:38] draw 15 of 20 done
+[2026-12-01T04:33:23] draw 16 of 20 done
+[2026-12-01T04:34:08] draw 17 of 20 done
+[2026-12-01T04:34:54] draw 18 of 20 done
+[2026-12-01T04:35:39] draw 19 of 20 done
+[2026-12-01T04:36:24] draw 20 of 20 done
+[2026-12-01T04:36:24] present if count >= 16 of 20; absent if count <= 4
+[2026-12-01T04:36:40]   LITHIUM    present   1286104 | lost     69144 (5.4%) | gained      8144
+[2026-12-01T04:36:51]   NULL_ctrl  present   1213037 | lost        55 (0.0%) | gained        57
+[2026-12-01T04:37:02]   NULL_nol   present   1474469 | lost      1185 (0.1%) | gained      3506
+[2026-12-01T04:37:13]   NULL_lit   present    809187 | lost       144 (0.0%) | gained       465
+[2026-12-01T04:37:14] 
+[2026-12-01T04:37:14] === read the LITHIUM row against the three NULL rows ===
+[2026-12-01T04:37:14]     if the nulls also lose large numbers, the lithium count is not a result
+[2026-12-01T04:37:14] === netmet-068 COMPLETE ===
