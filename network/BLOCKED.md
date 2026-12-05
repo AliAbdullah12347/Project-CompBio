@@ -923,3 +923,10 @@ Calls: pickSoftThreshold -> match.fun -> get
 Execution halted
 ```
 
+
+## 2026-12-05  iMac checkout was stale; local driver duplicated cluster work (resolved)
+After the 26-day network outage the iMac resumed ref-002 from Nov-5 checkpoints, while `origin/main`
+already had all 67 rows DONE from the cluster. Stopped the run and reset to `origin/main`; nothing was
+pushed. **Needs a human (optional):** add a `git fetch` + "behind origin?" guard to `run_next.sh`,
+or disable the iMac LaunchDaemon now that compute lives on the cluster. Also, the cluster's ann-044
+committed no `network/config/ann-044.json`.

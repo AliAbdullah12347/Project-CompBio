@@ -1,5 +1,13 @@
 # Arm 3 — Run State
 
+> **2026-12-05 — read this first.** This file's body below is a 2026-11-02 snapshot and is
+> **stale**. The queue is **67/67 DONE**: the remaining rows ran on the research cluster on
+> 9–15 Nov, and the arm was closed out on 2026-11-15. The current status and the arm's
+> conclusions are in `NEXT_STEPS.md` (top block) and `RANKING.md`.
+> 2026-12-05 iMac session: findings added for corr-005 and ann-044 (+ `analyses/020`). A duplicate
+> local ref-002 run was stopped after an outage left this checkout 20+ commits behind
+> (`BLOCKED.md`). Nothing is running and nothing is queued.
+
 **Updated:** 2026-11-02T21:00Z (session 26: ref-003 DONE 18/25, I=4; DONE=18, PENDING=32, BLOCKED=1 [ref-002]. Next: ref-004.)
 
 **Session 24:** pres-030 DONE (20/20 draws) — density>>connectivity split identical in nolith and lith; 21/25, Interest 6/10. Next: samp-043. Queue DONE=14, PENDING=37.  samp-043 DONE (15/25, I=4). Next: ann-041. Queue DONE=15, PENDING=36.  ann-041 DONE (16/25, I=5). Next: ann-042. DONE=16, PENDING=35.  ann-042 DONE (17/25, I=5). Next: ref-002 (long). DONE=17, PENDING=34.  ref-002 started, interrupted at 2 h tool limit (stale RUNNING, checkpoints kept; next run_next.sh resumes it).

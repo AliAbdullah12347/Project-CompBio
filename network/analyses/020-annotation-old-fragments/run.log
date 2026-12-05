@@ -1,0 +1,21 @@
+[2026-12-04T21:46:04] === 020-annotation-old-fragments starting ===
+Allowing parallel execution with up to 3 working processes.
+[2026-12-04T21:46:11] config written: network/analyses/020-annotation-old-fragments/config.json
+load_project: reusing cache /Users/Aaylab/Project-CompBio/network/cache/project.rds
+[2026-12-04T21:46:12] 71 non-grey modules (expect 71)
+[2026-12-04T21:46:12] agreement with cluster ann-044 reference_gene_modules.csv: 100%
+[2026-12-04T21:46:35] 10509 genes with GO annotation
+[2026-12-04T21:46:42] phyper matches fisher.test on 25 sampled terms
+[2026-12-04T21:46:50] 48/71 modules have >=1 GO term at FDR<0.05
+[2026-12-04T21:46:50] CONFIRMED: network/runs/mod-000-resolution/labels_p12_ds4.rds now holds the CURRENT 71-module partition; old 33-module labels are lost
+[2026-12-04T21:46:51] 33 old modules in 012 GO results
+[2026-12-04T21:46:55] old modules with >=1 FDR<0.05 top term: 26/33; term FDR<0.05 in same-named new module: 4; in module holding most old hubs: 14; in any new module: 23
+[2026-12-04T21:46:55] old hubs landing in same-named new module: 5/165
+[2026-12-04T21:46:55] darkturquoise: old n=140 new same-name n=153 Jaccard=0; best new=cyan (J=0.363); old top CC 'cytosolic ribosome' FDR in same-name=1, best anywhere=1.62e-49 in lightgreen
+[2026-12-04T21:46:55] darkred: old n=164 new same-name n=176 Jaccard=0; best new=red (J=0.381); old top CC 'cortical cytoskeleton' FDR in same-name=1, best anywhere=0.00269 in red
+[2026-12-04T21:46:55] modules whose top term is ribosomal/translation:
+       module n_genes    hub1            top_CC top_CC_fdr
+         cyan     247   COX7C          ribosome   3.10e-22
+   lightgreen     217    RPS8 ribosomal subunit   1.28e-51
+ mediumorchid      45 SCARNA2     mitochondrion   1.00e+00
+[2026-12-04T21:46:55] === 020-annotation-old-fragments DONE ===

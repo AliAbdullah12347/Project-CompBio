@@ -1,0 +1,640 @@
+"go_id","n_mod","n_universe","p_fisher","fdr","term_name","module","namespace","n_module_genes","n_sig_fdr05"
+"GO:0030217",7,225,4.54518408372821e-05,0.131539022744874,"T cell differentiation","antiquewhite4","BP",53,0
+"GO:0050851",6,155,4.96467343819113e-05,0.131539022744874,"antigen receptor-mediated signaling pathway","antiquewhite4","BP",53,0
+"GO:0050852",5,112,0.000113002894804803,0.148092903427755,"T cell receptor signaling pathway","antiquewhite4","BP",53,0
+"GO:0043679",2,34,0.00925945388659435,1,"axon terminus","antiquewhite4","CC",53,0
+"GO:0044306",2,42,0.0139045872983726,1,"neuron projection terminus","antiquewhite4","CC",53,0
+"GO:0043005",7,637,0.0182766699509613,1,"neuron projection","antiquewhite4","CC",53,0
+"GO:0003707",2,11,0.000966782550627616,0.908775597589959,"nuclear steroid receptor activity","antiquewhite4","MF",53,0
+"GO:0004713",3,84,0.00554423791006715,1,"protein tyrosine kinase activity","antiquewhite4","MF",53,0
+"GO:0004715",2,37,0.0109029436599421,1,"non-membrane spanning protein tyrosine kinase activity","antiquewhite4","MF",53,0
+"GO:0051607",31,223,3.96948528184709e-36,1.05171512542539e-32,"defense response to virus","bisque4","BP",70,124
+"GO:0140546",31,223,3.96948528184709e-36,1.05171512542539e-32,"defense response to symbiont","bisque4","BP",70,124
+"GO:0051707",45,845,1.47579438528212e-35,2.06052115533671e-32,"response to other organism","bisque4","BP",70,124
+"GO:0005737",61,7592,1.78211518710138e-06,0.0012902513954614,"cytoplasm","bisque4","CC",70,3
+"GO:0005829",40,3916,8.97393392665705e-06,0.00324856408144985,"cytosol","bisque4","CC",70,3
+"GO:0005622",65,9344,0.000159921023320562,0.038594273628029,"intracellular anatomical structure","bisque4","CC",70,3
+"GO:0003725",9,70,1.73207316560999e-10,1.62814877567339e-07,"double-stranded RNA binding","bisque4","MF",70,26
+"GO:0042802",21,1258,3.51462482621047e-06,0.00165187366831892,"identical protein binding","bisque4","MF",70,26
+"GO:0016763",4,37,5.39710924771391e-05,0.0142005489370675,"pentosyltransferase activity","bisque4","MF",70,26
+"GO:0098869",9,59,9.08995646287509e-05,0.243251282758272,"cellular oxidant detoxification","black","BP",392,0
+"GO:0098754",10,75,0.000120243074823102,0.243251282758272,"detoxification","black","BP",392,0
+"GO:0019730",7,37,0.000137715389370601,0.243251282758272,"antimicrobial humoral response","black","BP",392,0
+"GO:0016580",4,22,0.0046208610613522,1,"Sin3 complex","black","CC",392,0
+"GO:0070822",4,22,0.0046208610613522,1,"Sin3-type complex","black","CC",392,0
+"GO:0030315",3,21,0.0275098377015438,1,"T-tubule","black","CC",392,0
+"GO:0016668",5,10,6.890454477037e-06,0.00647702720841478,"oxidoreductase activity, acting on a sulfur group of donors, NAD(P) as acceptor","black","MF",392,3
+"GO:0016667",8,48,0.000117719861761996,0.049657357426681,"oxidoreductase activity, acting on a sulfur group of donors","black","MF",392,3
+"GO:0016209",8,50,0.000158480927957492,0.049657357426681,"antioxidant activity","black","MF",392,3
+"GO:0006399",35,180,2.11652609691621e-07,0.0011215471787559,"tRNA metabolic process","blue","BP",943,3
+"GO:0034470",56,393,3.55284626716965e-06,0.00941326618486599,"ncRNA processing","blue","BP",943,3
+"GO:0034660",69,535,9.56062629311826e-06,0.0168872529090779,"ncRNA metabolic process","blue","BP",943,3
+"GO:0042101",19,38,4.25950932287148e-12,3.08388474975895e-09,"T cell receptor complex","blue","CC",943,4
+"GO:0005759",52,400,9.79128836411154e-05,0.0354444638780838,"mitochondrial matrix","blue","CC",943,4
+"GO:0098802",21,117,0.000184470245111847,0.0374084643836397,"plasma membrane signaling receptor complex","blue","CC",943,4
+"GO:0003823",12,41,3.57591986953977e-05,0.027266561684341,"antigen binding","blue","MF",943,3
+"GO:0140640",62,493,5.80139610305127e-05,0.027266561684341,"catalytic activity, acting on a nucleic acid","blue","MF",943,3
+"GO:0140101",21,115,0.000143412875209174,0.044936034232208,"catalytic activity, acting on a tRNA","blue","MF",943,3
+"GO:0003407",7,25,0.00012025514585767,0.592034276589075,"neural retina development","brown","BP",588,0
+"GO:0010452",5,13,0.000223451321603727,0.592034276589075,"histone H3-K36 methylation","brown","BP",588,0
+"GO:0060041",10,61,0.000549555268795213,0.891938249590442,"retina development in camera-type eye","brown","BP",588,0
+"GO:0099738",5,19,0.001591949018232,1,"cell cortex region","brown","CC",588,0
+"GO:0000118",9,74,0.00819011208394225,1,"histone deacetylase complex","brown","CC",588,0
+"GO:0070603",9,82,0.015569908046487,1,"SWI/SNF superfamily-type complex","brown","CC",588,0
+"GO:0018024",7,35,0.0011125165162268,0.409490894678914,"histone-lysine N-methyltransferase activity","brown","MF",588,0
+"GO:0016279",8,47,0.00151387593066985,0.409490894678914,"protein-lysine N-methyltransferase activity","brown","MF",588,0
+"GO:0042054",8,47,0.00151387593066985,0.409490894678914,"histone methyltransferase activity","brown","MF",588,0
+"GO:0006954",13,453,5.22358421321503e-06,0.0276797727458265,"inflammatory response","brown4","BP",79,1
+"GO:0009605",23,1488,3.54244280992057e-05,0.0779570802662572,"response to external stimulus","brown4","BP",79,1
+"GO:0051707",16,845,7.15844543476372e-05,0.0779570802662572,"response to other organism","brown4","BP",79,1
+"GO:0031224",35,2444,5.88423252773422e-07,0.000426018435007958,"intrinsic component of membrane","brown4","CC",79,4
+"GO:0016021",32,2392,1.10545328827566e-05,0.00348756397686062,"integral component of membrane","brown4","CC",79,4
+"GO:0005886",33,2544,1.44512319483175e-05,0.00348756397686062,"plasma membrane","brown4","CC",79,4
+"GO:0005126",5,111,0.000707111422969813,0.386797598887203,"cytokine receptor binding","brown4","MF",79,0
+"GO:0070851",4,66,0.000822973614653624,0.386797598887203,"growth factor receptor binding","brown4","MF",79,0
+"GO:0005102",11,629,0.00208360288218274,0.535995418445267,"signaling receptor binding","brown4","MF",79,0
+"GO:0001771",3,13,2.18172123365007e-05,0.0935314953150203,"immunological synapse formation","coral1","BP",54,0
+"GO:2000401",4,43,3.53015645650199e-05,0.0935314953150203,"regulation of lymphocyte migration","coral1","BP",54,0
+"GO:0072676",4,67,0.000202904086873454,0.316065814400946,"lymphocyte migration","coral1","BP",54,0
+"GO:0005770",5,217,0.00249721479413636,0.513502377847948,"late endosome","coral1","CC",54,0
+"GO:0030027",4,140,0.00320885485020277,0.513502377847948,"lamellipodium","coral1","CC",54,0
+"GO:0005768",9,719,0.00363452928460843,0.513502377847948,"endosome","coral1","CC",54,0
+"GO:0000339",2,16,0.0021589899233105,0.786100456867622,"RNA cap binding","coral1","MF",54,0
+"GO:0003725",3,70,0.00350324770599447,0.786100456867622,"double-stranded RNA binding","coral1","MF",54,0
+"GO:0042578",5,242,0.00398747909325055,0.786100456867622,"phosphoric ester hydrolase activity","coral1","MF",54,0
+"GO:0044283",7,336,0.000424879511374538,0.972112190447989,"small molecule biosynthetic process","coral2","BP",51,0
+"GO:0045723",2,12,0.00107163425890241,0.972112190447989,"positive regulation of fatty acid biosynthetic process","coral2","BP",51,0
+"GO:0071705",14,1394,0.00115487115851952,0.972112190447989,"nitrogen compound transport","coral2","BP",51,0
+"GO:0030426",4,104,0.000870391625160675,0.375493008564457,"growth cone","coral2","CC",51,0
+"GO:0030427",4,109,0.0010372735043217,0.375493008564457,"site of polarized growth","coral2","CC",51,0
+"GO:0150034",4,134,0.00221996162479596,0.535750738784093,"distal axon","coral2","CC",51,0
+"GO:0046965",2,11,0.000895388071749934,0.341423234260598,"nuclear retinoid X receptor binding","coral2","MF",51,0
+"GO:0047617",2,11,0.000895388071749934,0.341423234260598,"acyl-CoA hydrolase activity","coral2","MF",51,0
+"GO:0016289",2,13,0.00126314035018986,0.341423234260598,"CoA hydrolase activity","coral2","MF",51,0
+"GO:0002181",25,149,1.75590362488038e-16,6.61565946430683e-13,"cytoplasmic translation","cyan","BP",247,62
+"GO:0006119",23,123,2.49694639151041e-16,6.61565946430683e-13,"oxidative phosphorylation","cyan","BP",247,62
+"GO:0006412",44,583,1.40416958822398e-14,1.84840496540342e-11,"translation","cyan","BP",247,62
+"GO:0005840",36,193,5.20994266319843e-25,3.10285441682319e-22,"ribosome","cyan","CC",247,61
+"GO:0044391",34,169,8.57142104094805e-25,3.10285441682319e-22,"ribosomal subunit","cyan","CC",247,61
+"GO:0098798",40,260,2.06536787000033e-24,4.98442112626746e-22,"mitochondrial protein-containing complex","cyan","CC",247,61
+"GO:0003735",34,146,4.75848429543732e-27,4.47297523771108e-24,"structural constituent of ribosome","cyan","MF",247,18
+"GO:0005198",36,372,2.53190926655483e-15,1.18999735528077e-12,"structural molecule activity","cyan","MF",247,18
+"GO:0046933",8,14,6.12096767731729e-11,1.91790320555942e-08,"proton-transporting ATP synthase activity, rotational mechanism","cyan","MF",247,18
+"GO:0006488",4,18,6.82339107218144e-05,0.179862592745053,"dolichol-linked oligosaccharide biosynthetic process","darkgreen","BP",158,0
+"GO:0006490",4,19,8.55727273350148e-05,0.179862592745053,"oligosaccharide-lipid intermediate biosynthetic process","darkgreen","BP",158,0
+"GO:0006487",6,59,0.000101828227634489,0.179862592745053,"protein N-linked glycosylation","darkgreen","BP",158,0
+"GO:0005743",21,408,5.2144930500393e-08,2.28558449441673e-05,"mitochondrial inner membrane","darkgreen","CC",158,13
+"GO:0019866",22,451,6.31376932159318e-08,2.28558449441673e-05,"organelle inner membrane","darkgreen","CC",158,13
+"GO:0005739",39,1295,2.30405924305854e-07,5.56046297324794e-05,"mitochondrion","darkgreen","CC",158,13
+"GO:0005515",130,8464,5.68856147029325e-05,0.0534724778207566,"protein binding","darkgreen","MF",158,0
+"GO:0003674",145,10086,0.000226390950538267,0.106403746752985,"molecular_function","darkgreen","MF",158,0
+"GO:0005488",138,9480,0.000503489745641296,0.157760120300939,"binding","darkgreen","MF",158,0
+"GO:0050794",104,6197,2.54434322638768e-07,0.000939637693932669,"regulation of cellular process","darkgrey","BP",147,111
+"GO:0050789",107,6500,3.54647176422974e-07,0.000939637693932669,"regulation of biological process","darkgrey","BP",147,111
+"GO:0016482",11,147,1.36342029226437e-06,0.00240825470956963,"cytosolic transport","darkgrey","BP",147,111
+"GO:0043232",73,3355,4.31970457918871e-09,1.58574564326364e-06,"intracellular non-membrane-bounded organelle","darkgrey","CC",147,20
+"GO:0043228",73,3356,4.38051282669514e-09,1.58574564326364e-06,"non-membrane-bounded organelle","darkgrey","CC",147,20
+"GO:0005694",36,1137,3.19943093963668e-08,7.72129333432318e-06,"chromosome","darkgrey","CC",147,20
+"GO:0005515",126,8464,1.03447900095707e-06,0.000972410260899649,"protein binding","darkgrey","MF",147,10
+"GO:0140096",35,1462,3.3595727311653e-05,0.0112466184167284,"catalytic activity, acting on a protein","darkgrey","MF",147,10
+"GO:0042393",11,207,3.5893463032112e-05,0.0112466184167284,"histone binding","darkgrey","MF",147,10
+"GO:0048736",6,83,8.88075479197019e-05,0.23529559821325,"appendage development","darkmagenta","BP",109,0
+"GO:0060173",6,83,8.88075479197019e-05,0.23529559821325,"limb development","darkmagenta","BP",109,0
+"GO:0030513",3,15,0.000280482287238704,0.239060630647844,"positive regulation of BMP signaling pathway","darkmagenta","BP",109,0
+"GO:0005829",54,3916,7.1961550540621e-05,0.0521001625914096,"cytosol","darkmagenta","CC",109,0
+"GO:0010494",4,72,0.0037077201544477,0.937760341373111,"cytoplasmic stress granule","darkmagenta","CC",109,0
+"GO:0005769",8,290,0.00407792271637412,0.937760341373111,"early endosome","darkmagenta","CC",109,0
+"GO:0019211",4,19,1.9980006374267e-05,0.0187812059918109,"phosphatase activator activity","darkmagenta","MF",109,2
+"GO:0019208",6,78,6.26235026746318e-05,0.029433046257077,"phosphatase regulator activity","darkmagenta","MF",109,2
+"GO:0008047",11,385,0.000575013406473269,0.180170867361624,"enzyme activator activity","darkmagenta","MF",109,2
+"GO:0033081",4,18,1.76815613810953e-05,0.0936945937584238,"regulation of T cell differentiation in thymus","darkolivegreen","BP",112,0
+"GO:0050863",10,253,9.75226832166211e-05,0.258386349182438,"regulation of T cell activation","darkolivegreen","BP",112,0
+"GO:0033077",5,65,0.000298404971228043,0.471988243040103,"T cell differentiation in thymus","darkolivegreen","BP",112,0
+"GO:0031253",6,169,0.00432400227071979,1,"cell projection membrane","darkolivegreen","CC",112,0
+"GO:0008023",3,42,0.00642041470244297,1,"transcription elongation factor complex","darkolivegreen","CC",112,0
+"GO:0009897",6,205,0.0107881436339842,1,"external side of plasma membrane","darkolivegreen","CC",112,0
+"GO:0042578",7,242,0.00640637712394745,1,"phosphoric ester hydrolase activity","darkolivegreen","MF",112,0
+"GO:0050145",2,14,0.00688872270244495,1,"nucleoside monophosphate kinase activity","darkolivegreen","MF",112,0
+"GO:0008649",2,19,0.0125690744575696,1,"rRNA methyltransferase activity","darkolivegreen","MF",112,0
+"GO:0008150",134,9873,5.19308349988505e-08,0.000275181494658909,"biological_process","darkorange","BP",140,2
+"GO:0009987",129,9415,6.12393040335975e-07,0.00162253536037017,"cellular process","darkorange","BP",140,2
+"GO:0008152",105,7260,3.72652915973166e-05,0.0658229267247269,"metabolic process","darkorange","BP",140,2
+"GO:0005575",135,10217,4.50369034347151e-07,0.000326067180867338,"cellular_component","darkorange","CC",140,8
+"GO:0110165",134,10147,1.06884233181477e-06,0.000386920924116945,"cellular anatomical entity","darkorange","CC",140,8
+"GO:0005622",125,9344,3.12545716688451e-05,0.00754276996274796,"intracellular anatomical structure","darkorange","CC",140,8
+"GO:0003674",135,10086,1.03439176608991e-07,9.72328260124518e-05,"molecular_function","darkorange","MF",140,9
+"GO:0005515",120,8464,1.87140204929164e-06,0.000879558963167069,"protein binding","darkorange","MF",140,9
+"GO:0003723",35,1398,4.0370425630156e-06,0.000953069502112656,"RNA binding","darkorange","MF",140,9
+"GO:0065007",68,6892,1.6151873954552e-07,0.000855887800851712,"biological regulation","darkorange2","BP",82,3
+"GO:0050789",63,6500,4.78452952612669e-06,0.0101927482414454,"regulation of biological process","darkorange2","BP",82,3
+"GO:0050794",61,6197,5.7705689232565e-06,0.0101927482414454,"regulation of cellular process","darkorange2","BP",82,3
+"GO:0005829",44,3916,2.86058907331206e-05,0.0207106648907793,"cytosol","darkorange2","CC",82,3
+"GO:0005622",75,9344,0.000192975169004818,0.0472040573622174,"intracellular anatomical structure","darkorange2","CC",82,3
+"GO:0005643",5,81,0.000195596922771619,0.0472040573622174,"nuclear pore","darkorange2","CC",82,3
+"GO:0004672",11,377,3.66523256243003e-05,0.0344531860868423,"protein kinase activity","darkorange2","MF",82,1
+"GO:0004674",9,307,0.000190164884902055,0.0506618802192668,"protein serine/threonine kinase activity","darkorange2","MF",82,1
+"GO:0008139",3,18,0.000213330108497958,0.0506618802192668,"nuclear localization sequence binding","darkorange2","MF",82,1
+"GO:1902622",5,34,0.000109779272591988,0.465121354305133,"regulation of neutrophil migration","darkred","BP",176,0
+"GO:0031175",18,482,0.000175550614948154,0.465121354305133,"neuron projection development","darkred","BP",176,0
+"GO:1902624",4,24,0.000337055166177989,0.552192189341564,"positive regulation of neutrophil migration","darkred","BP",176,0
+"GO:0030424",14,317,0.000174845564386902,0.072044221189547,"axon","darkred","CC",176,0
+"GO:0045202",21,621,0.000199017185606483,0.072044221189547,"synapse","darkred","CC",176,0
+"GO:0030054",29,1063,0.000481480273493853,0.0883364477896895,"cell junction","darkred","CC",176,0
+"GO:0005096",12,190,1.70884599097052e-05,0.0160631523151228,"GTPase activator activity","darkred","MF",176,1
+"GO:0008047",15,385,0.000397377192400617,0.103277314249097,"enzyme activator activity","darkred","MF",176,1
+"GO:0030695",14,347,0.000439477932974881,0.103277314249097,"GTPase regulator activity","darkred","MF",176,1
+"GO:0034660",10,535,0.000145302043692906,0.487200782027118,"ncRNA metabolic process","darkseagreen4","BP",57,0
+"GO:0010467",32,4011,0.000183884046811519,0.487200782027118,"gene expression","darkseagreen4","BP",57,0
+"GO:0034470",8,393,0.000409003456411588,0.606834697990813,"ncRNA processing","darkseagreen4","BP",57,0
+"GO:0032040",3,36,0.00059488091476129,0.430693782287174,"small-subunit processome","darkseagreen4","CC",57,0
+"GO:0032039",2,17,0.00271478613806513,0.667062862153588,"integrator complex","darkseagreen4","CC",57,0
+"GO:0031234",3,61,0.0027640726332331,0.667062862153588,"extrinsic component of cytoplasmic side of plasma membrane","darkseagreen4","CC",57,0
+"GO:0004698",2,12,0.00133710230348058,0.740504243824985,"calcium-dependent protein kinase C activity","darkseagreen4","MF",57,0
+"GO:0004697",2,13,0.00157554094430848,0.740504243824985,"protein kinase C activity","darkseagreen4","MF",57,0
+"GO:0009931",2,18,0.00304512110630881,0.797432521559957,"calcium-dependent protein serine/threonine kinase activity","darkseagreen4","MF",57,0
+"GO:0060271",11,227,5.22284260732884e-08,0.000265851747627769,"cilium assembly","darkslateblue","BP",70,7
+"GO:0044782",11,242,1.00340346339977e-07,0.000265851747627769,"cilium organization","darkslateblue","BP",70,7
+"GO:0120031",11,353,4.19685319438844e-06,0.0067094414333749,"plasma membrane bounded cell projection assembly","darkslateblue","BP",70,7
+"GO:0005929",11,350,3.866799382312e-06,0.00279956275279389,"cilium","darkslateblue","CC",70,5
+"GO:0035869",4,44,0.000107673321632346,0.0366169319506983,"ciliary transition zone","darkslateblue","CC",70,5
+"GO:0097733",4,48,0.000151727618580242,0.0366169319506983,"photoreceptor cell cilium","darkslateblue","CC",70,5
+"GO:0030544",2,36,0.0175733724873626,1,"Hsp70 protein binding","darkslateblue","MF",70,0
+"GO:0004112",1,10,0.0551973068558385,1,"cyclic-nucleotide phosphodiesterase activity","darkslateblue","MF",70,0
+"GO:0016530",1,10,0.0551973068558385,1,"metallochaperone activity","darkslateblue","MF",70,0
+"GO:0090630",5,80,0.00309648839192227,1,"activation of GTPase activity","darkturquoise","BP",153,0
+"GO:0042391",7,156,0.00323995253328314,1,"regulation of membrane potential","darkturquoise","BP",153,0
+"GO:0001963",2,10,0.00641034424521386,1,"synaptic transmission, dopaminergic","darkturquoise","BP",153,0
+"GO:0098862",6,75,0.000323876558234079,0.234486628161473,"cluster of actin-based cell projections","darkturquoise","CC",153,0
+"GO:0032420",3,23,0.00274138901736332,0.698343588685167,"stereocilium","darkturquoise","CC",153,0
+"GO:0098858",6,114,0.00289368890339158,0.698343588685167,"actin-based cell projection","darkturquoise","CC",153,0
+"GO:0015145",2,10,0.00641034424521386,1,"monosaccharide transmembrane transporter activity","darkturquoise","MF",153,0
+"GO:0051119",2,12,0.00925064360234514,1,"sugar transmembrane transporter activity","darkturquoise","MF",153,0
+"GO:0016646",2,13,0.0108444481301557,1,"oxidoreductase activity, acting on the CH-NH group of donors, NAD or NADP as acceptor","darkturquoise","MF",153,0
+"GO:0050896",47,4687,0.000392710289397323,1,"response to stimulus","floralwhite","BP",83,0
+"GO:0070129",3,24,0.000532781251678022,1,"regulation of mitochondrial translation","floralwhite","BP",83,0
+"GO:0048147",3,25,0.000602511779540316,1,"negative regulation of fibroblast proliferation","floralwhite","BP",83,0
+"GO:0042101",5,38,5.0833907020824e-06,0.00368037486830766,"T cell receptor complex","floralwhite","CC",83,1
+"GO:0043235",7,202,0.000406265810292282,0.147068223325806,"receptor complex","floralwhite","CC",83,1
+"GO:0071944",31,2684,0.000814956823045887,0.196676246628407,"cell periphery","floralwhite","CC",83,1
+"GO:0004714",2,18,0.00634923678566349,1,"transmembrane receptor protein tyrosine kinase activity","floralwhite","MF",83,0
+"GO:0043548",2,18,0.00634923678566349,1,"phosphatidylinositol 3-kinase binding","floralwhite","MF",83,0
+"GO:0005154",2,22,0.00942117897638099,1,"epidermal growth factor receptor binding","floralwhite","MF",83,0
+"GO:0043153",5,23,0.00104698019654065,1,"entrainment of circadian clock by photoperiod","green","BP",435,0
+"GO:0009648",5,24,0.0012847426348977,1,"photoperiodism","green","BP",435,0
+"GO:0009649",5,25,0.00156011869036617,1,"entrainment of circadian clock","green","BP",435,0
+"GO:0000812",4,14,0.00114079412724995,0.809951498488207,"Swr1 complex","green","CC",435,0
+"GO:0097346",5,27,0.0022374350786967,0.809951498488207,"INO80-type complex","green","CC",435,0
+"GO:0070603",7,82,0.0251036168957356,1,"SWI/SNF superfamily-type complex","green","CC",435,0
+"GO:0001221",11,85,0.00018346272405006,0.172454960607056,"transcription coregulator binding","green","MF",435,0
+"GO:0001222",6,38,0.00194088320409056,0.912215105922564,"transcription corepressor binding","green","MF",435,0
+"GO:0001227",15,197,0.00411461615580894,0.931535703035533,"DNA-binding transcription repressor activity, RNA polymerase II-specific","green","MF",435,0
+"GO:0071560",14,156,8.63292961039329e-05,0.300419042737063,"cellular response to transforming growth factor beta stimulus","greenyellow","BP",335,0
+"GO:0071559",14,160,0.000113387070291399,0.300419042737063,"response to transforming growth factor beta","greenyellow","BP",335,0
+"GO:0007179",12,128,0.000182001162928348,0.321474720785772,"transforming growth factor beta receptor signaling pathway","greenyellow","BP",335,0
+"GO:0005769",19,290,0.000351279068673782,0.254326045719818,"early endosome","greenyellow","CC",335,0
+"GO:0000123",6,84,0.026262716101807,1,"histone acetyltransferase complex","greenyellow","CC",335,0
+"GO:0030057",2,10,0.0285100859832608,1,"desmosome","greenyellow","CC",335,0
+"GO:0003713",16,226,0.000438742142201636,0.249346000541406,"transcription coactivator activity","greenyellow","MF",335,0
+"GO:0002039",7,53,0.000530523405407248,0.249346000541406,"p53 binding","greenyellow","MF",335,0
+"GO:0070577",4,20,0.00181648047228105,0.426872910986047,"lysine-acetylated histone binding","greenyellow","MF",335,0
+"GO:0050708",10,138,0.000163271417505775,0.685633863069527,"regulation of protein secretion","grey60","BP",218,0
+"GO:0050796",7,76,0.000374263164117447,0.685633863069527,"regulation of insulin secretion","grey60","BP",218,0
+"GO:0090276",7,84,0.000688638095087525,0.685633863069527,"regulation of peptide hormone secretion","grey60","BP",218,0
+"GO:0099060",3,12,0.00105648235343096,0.411004864885914,"integral component of postsynaptic specialization membrane","grey60","CC",218,0
+"GO:0099634",4,29,0.00157793616138792,0.411004864885914,"postsynaptic specialization membrane","grey60","CC",218,0
+"GO:0098948",3,14,0.0017030588324002,0.411004864885914,"intrinsic component of postsynaptic specialization membrane","grey60","CC",218,0
+"GO:0048306",4,40,0.00522150614553005,1,"calcium-dependent protein binding","grey60","MF",218,0
+"GO:0015298",3,24,0.00831908947751838,1,"solute:cation antiporter activity","grey60","MF",218,0
+"GO:0005109",2,10,0.0126786395378753,1,"frizzled binding","grey60","MF",218,0
+"GO:0006914",9,453,0.000236387282144766,0.626308104042557,"autophagy","honeydew1","BP",58,0
+"GO:0061919",9,453,0.000236387282144766,0.626308104042557,"process utilizing autophagic mechanism","honeydew1","BP",58,0
+"GO:0061912",4,77,0.000456683806550987,0.806655830304559,"selective autophagy","honeydew1","BP",58,0
+"GO:0032991",30,3787,0.000624845053224722,0.452387818534699,"protein-containing complex","honeydew1","CC",58,0
+"GO:0019005",3,48,0.00145737226705523,0.527568760673992,"SCF ubiquitin ligase complex","honeydew1","CC",58,0
+"GO:0000151",5,262,0.0075416862955625,1,"ubiquitin ligase complex","honeydew1","CC",58,0
+"GO:0003674",55,10086,0.00326896484561898,1,"molecular_function","honeydew1","MF",58,0
+"GO:0070273",2,23,0.0051330105810892,1,"phosphatidylinositol-4-phosphate binding","honeydew1","MF",58,0
+"GO:0004177",2,28,0.00755485995616145,1,"aminopeptidase activity","honeydew1","MF",58,0
+"GO:0010033",32,1726,3.14554157696109e-08,0.000166682248163168,"response to organic substance","ivory","BP",84,24
+"GO:0042221",34,2201,8.64206249260475e-07,0.00228971445741563,"response to chemical","ivory","BP",84,24
+"GO:0071310",25,1367,2.34861008306965e-06,0.00378832819150493,"cellular response to organic substance","ivory","BP",84,24
+"GO:0071944",42,2684,9.36990127647203e-09,6.78380852416575e-06,"cell periphery","ivory","CC",84,21
+"GO:0005886",39,2544,8.79441416027235e-08,3.18357792601859e-05,"plasma membrane","ivory","CC",84,21
+"GO:0031982",34,2450,1.04081750030854e-05,0.00193612178702158,"vesicle","ivory","CC",84,21
+"GO:0003674",81,10086,4.52446452540859e-05,0.0425299665388408,"molecular_function","ivory","MF",84,1
+"GO:0019899",22,1504,0.000332876785367978,0.15645208912295,"enzyme binding","ivory","MF",84,1
+"GO:0005515",71,8464,0.00059960575242719,0.187876469093853,"protein binding","ivory","MF",84,1
+"GO:0001906",9,100,1.25463880877358e-09,6.33867222204599e-06,"cell killing","lavenderblush3","BP",61,22
+"GO:0002443",12,251,2.70923152200363e-09,6.33867222204599e-06,"leukocyte mediated immunity","lavenderblush3","BP",61,22
+"GO:0019835",5,14,4.77720889554759e-09,6.33867222204599e-06,"cytolysis","lavenderblush3","BP",61,22
+"GO:0044194",5,13,3.08269546013574e-09,2.23187151313828e-06,"cytolytic granule","lavenderblush3","CC",61,7
+"GO:0005887",13,601,5.63278814861106e-06,0.00203906930979721,"integral component of plasma membrane","lavenderblush3","CC",61,7
+"GO:0031226",13,632,9.70977970987073e-06,0.00234329350331547,"intrinsic component of plasma membrane","lavenderblush3","CC",61,7
+"GO:0004888",12,322,4.38754069539445e-08,4.12428825367078e-05,"transmembrane signaling receptor activity","lavenderblush3","MF",61,8
+"GO:0004930",8,122,1.35338936915649e-07,6.36093003503551e-05,"G protein-coupled receptor activity","lavenderblush3","MF",61,8
+"GO:0038023",12,444,1.3915497020703e-06,0.000327014179986522,"signaling receptor activity","lavenderblush3","MF",61,8
+"GO:0032418",3,63,0.000463600317270328,1,"lysosome localization","lightcoral","BP",30,0
+"GO:1990849",3,63,0.000463600317270328,1,"vacuolar localization","lightcoral","BP",30,0
+"GO:0032482",2,19,0.000948003308796646,1,"Rab protein signal transduction","lightcoral","BP",30,0
+"GO:0005938",4,185,0.000979637365218718,0.709257452418352,"cell cortex","lightcoral","CC",30,0
+"GO:0030864",2,45,0.00527784427524894,1,"cortical actin cytoskeleton","lightcoral","CC",30,0
+"GO:0030863",2,64,0.0104455568789494,1,"cortical cytoskeleton","lightcoral","CC",30,0
+"GO:0035064",3,65,0.000508271679905466,0.238887689555569,"methylated histone binding","lightcoral","MF",30,0
+"GO:0140034",3,65,0.000508271679905466,0.238887689555569,"methylation-dependent protein binding","lightcoral","MF",30,0
+"GO:0003925",2,29,0.00221716163679757,0.694710646196572,"G protein activity","lightcoral","MF",30,0
+"GO:0048875",5,12,1.39058938583036e-06,0.0073687331555151,"chemical homeostasis within a tissue","lightcyan","BP",226,4
+"GO:0043129",4,10,2.0913468534667e-05,0.0485845692245375,"surfactant homeostasis","lightcyan","BP",226,4
+"GO:0048699",29,697,2.78258531791166e-05,0.0485845692245375,"generation of neurons","lightcyan","BP",226,4
+"GO:0070161",32,680,7.60264438359553e-07,0.000550431453372316,"anchoring junction","lightcyan","CC",226,8
+"GO:0030054",40,1063,8.07994827791494e-06,0.0025569763866439,"cell junction","lightcyan","CC",226,8
+"GO:0071944",77,2684,1.05952060220051e-05,0.0025569763866439,"cell periphery","lightcyan","CC",226,8
+"GO:0005201",5,33,0.000304675682305265,0.282151354801581,"extracellular matrix structural constituent","lightcyan","MF",226,0
+"GO:0003779",13,253,0.00077029892868206,0.282151354801581,"actin binding","lightcyan","MF",226,0
+"GO:0005245",3,13,0.00150382696488999,0.282151354801581,"voltage-gated calcium channel activity","lightcyan","MF",226,0
+"GO:0090181",2,23,0.0117430687743794,1,"regulation of cholesterol metabolic process","lightcyan1","BP",89,0
+"GO:0007005",8,441,0.0139411048903799,1,"mitochondrion organization","lightcyan1","BP",89,0
+"GO:0006783",2,29,0.0183270016861252,1,"heme biosynthetic process","lightcyan1","BP",89,0
+"GO:0045177",4,187,0.0458264980081456,1,"apical part of cell","lightcyan1","CC",89,0
+"GO:0005759",6,400,0.0682197270707824,1,"mitochondrial matrix","lightcyan1","CC",89,0
+"GO:0030877",1,10,0.0696983978702179,1,"beta-catenin destruction complex","lightcyan1","CC",89,0
+"GO:0008237",3,84,0.02258613640081,1,"metallopeptidase activity","lightcyan1","MF",89,0
+"GO:0042162",2,34,0.0247445331109576,1,"telomeric DNA binding","lightcyan1","MF",89,0
+"GO:0004222",2,41,0.0350194256065845,1,"metalloendopeptidase activity","lightcyan1","MF",89,0
+"GO:0002181",46,149,1.83911942199795e-45,9.74549381716713e-42,"cytoplasmic translation","lightgreen","BP",217,27
+"GO:0006412",59,583,2.79748143901644e-29,7.41192707267405e-26,"translation","lightgreen","BP",217,27
+"GO:0043043",59,598,1.11098134787008e-28,1.96236338745452e-25,"peptide biosynthetic process","lightgreen","BP",217,27
+"GO:0044391",54,169,1.76282036552076e-54,1.27628194463703e-51,"ribosomal subunit","lightgreen","CC",217,44
+"GO:0005840",55,193,2.14713214223417e-52,7.7726183548877e-50,"ribosome","lightgreen","CC",217,44
+"GO:0022626",43,92,6.69365834795217e-52,1.61540288130579e-49,"cytosolic ribosome","lightgreen","CC",217,44
+"GO:0003735",52,146,2.72293354931798e-55,2.5595575363589e-52,"structural constituent of ribosome","lightgreen","MF",217,7
+"GO:0005198",54,372,9.15929939123947e-35,4.30487071388255e-32,"structural molecule activity","lightgreen","MF",217,7
+"GO:0019843",19,59,1.48286751185371e-19,4.6463182038083e-17,"rRNA binding","lightgreen","MF",217,7
+"GO:0070887",25,1723,2.69647719815981e-07,0.00142886326730489,"cellular response to chemical stimulus","lightpink4","BP",62,9
+"GO:0042221",25,2201,2.56915322098707e-05,0.0475104399728294,"response to chemical","lightpink4","BP",62,9
+"GO:0010646",23,1959,3.80533629015806e-05,0.0475104399728294,"regulation of cell communication","lightpink4","BP",62,9
+"GO:0030667",7,232,0.000152666984720337,0.0364095901765136,"secretory granule membrane","lightpink4","CC",62,15
+"GO:0031224",25,2444,0.000154398586943568,0.0364095901765136,"intrinsic component of membrane","lightpink4","CC",62,15
+"GO:0031982",25,2450,0.000160811469080698,0.0364095901765136,"vesicle","lightpink4","CC",62,15
+"GO:0003953",3,13,3.31045961210472e-05,0.0103727734512615,"NAD+ nucleosidase activity","lightpink4","MF",62,7
+"GO:0050135",3,13,3.31045961210472e-05,0.0103727734512615,"NAD(P)+ nucleosidase activity","lightpink4","MF",62,7
+"GO:0061809",3,13,3.31045961210472e-05,0.0103727734512615,"NAD+ nucleotidase, cyclic ADP-ribose generating","lightpink4","MF",62,7
+"GO:0008380",7,379,5.1482004891868e-05,0.149414042144561,"RNA splicing","lightsteelblue","BP",33,0
+"GO:0010390",3,30,6.68987440264736e-05,0.149414042144561,"histone monoubiquitination","lightsteelblue","BP",33,0
+"GO:0006397",7,410,8.45899464868245e-05,0.149414042144561,"mRNA processing","lightsteelblue","BP",33,0
+"GO:0005681",5,181,0.000108105279073167,0.0417152289822526,"spliceosomal complex","lightsteelblue","CC",33,6
+"GO:0016607",6,338,0.000236438051573992,0.0417152289822526,"nuclear speck","lightsteelblue","CC",33,6
+"GO:0071005",3,48,0.000275822293585109,0.0417152289822526,"U2-type precatalytic spliceosome","lightsteelblue","CC",33,6
+"GO:0003723",13,1398,3.01419597658089e-05,0.020220296431774,"RNA binding","lightsteelblue","MF",33,2
+"GO:0003729",6,248,4.30219073016468e-05,0.020220296431774,"mRNA binding","lightsteelblue","MF",33,2
+"GO:0044183",3,47,0.000259053572341032,0.0811701193335235,"protein folding chaperone","lightsteelblue","MF",33,2
+"GO:0044238",67,6626,6.48316489265841e-05,0.184547101869711,"primary metabolic process","lightsteelblue1","BP",91,0
+"GO:0008150",86,9873,7.27516637540402e-05,0.184547101869711,"biological_process","lightsteelblue1","BP",91,0
+"GO:0006103",3,13,0.000104480336970963,0.184547101869711,"2-oxoglutarate metabolic process","lightsteelblue1","BP",91,0
+"GO:0005737",75,7592,1.12327098096467e-05,0.0031963607096083,"cytoplasm","lightsteelblue1","CC",91,21
+"GO:0009295",5,42,1.3244588575725e-05,0.0031963607096083,"nucleoid","lightsteelblue1","CC",91,21
+"GO:0042645",5,42,1.3244588575725e-05,0.0031963607096083,"mitochondrial nucleoid","lightsteelblue1","CC",91,21
+"GO:0005515",78,8464,0.00012161252716493,0.0949744800410636,"protein binding","lightsteelblue1","MF",91,0
+"GO:0005488",83,9480,0.0002660494728177,0.0949744800410636,"binding","lightsteelblue1","MF",91,0
+"GO:0003674",86,10086,0.000303110042684245,0.0949744800410636,"molecular_function","lightsteelblue1","MF",91,0
+"GO:0002376",53,1680,9.09061548024452e-08,0.000395010827713144,"immune system process","lightyellow","BP",188,26
+"GO:0006952",37,972,1.49088819669048e-07,0.000395010827713144,"defense response","lightyellow","BP",188,26
+"GO:0002573",13,147,3.59415870227873e-07,0.0006348482321125,"myeloid leukocyte differentiation","lightyellow","BP",188,26
+"GO:0031224",68,2444,9.60802957070208e-08,6.95621340918831e-05,"intrinsic component of membrane","lightyellow","CC",188,14
+"GO:0016021",66,2392,2.30264321082147e-07,7.99253981534488e-05,"integral component of membrane","lightyellow","CC",188,14
+"GO:0071944",71,2684,3.31182589033627e-07,7.99253981534488e-05,"cell periphery","lightyellow","CC",188,14
+"GO:0004888",15,322,0.000118635610992328,0.0457048197347201,"transmembrane signaling receptor activity","lightyellow","MF",188,3
+"GO:0038023",18,444,0.000145866445961873,0.0457048197347201,"signaling receptor activity","lightyellow","MF",188,3
+"GO:0060089",18,444,0.000145866445961873,0.0457048197347201,"molecular transducer activity","lightyellow","MF",188,3
+"GO:0021510",7,38,0.000110951808614013,0.587933633845656,"spinal cord development","magenta","BP",368,0
+"GO:0021517",4,16,0.00105638285054201,1,"ventral spinal cord development","magenta","BP",368,0
+"GO:0043651",3,10,0.00268301943726154,1,"linoleic acid metabolic process","magenta","BP",368,0
+"GO:0034703",8,50,0.000102400972962248,0.0741383044246677,"cation channel complex","magenta","CC",368,0
+"GO:0005891",4,15,0.000811189516476422,0.213751977207292,"voltage-gated calcium channel complex","magenta","CC",368,0
+"GO:0034702",8,68,0.000885712612737397,0.213751977207292,"ion channel complex","magenta","CC",368,0
+"GO:0004620",7,55,0.00115665415531222,0.985315793458029,"phospholipase activity","magenta","MF",368,0
+"GO:0016628",4,19,0.00209641658182559,0.985315793458029,"oxidoreductase activity, acting on the CH-CH group of donors, NAD or NADP as acceptor","magenta","MF",368,0
+"GO:0016298",7,66,0.0033595799044881,1,"lipase activity","magenta","MF",368,0
+"GO:0097202",3,16,6.72813828215561e-05,0.299561807905649,"activation of cysteine-type endopeptidase activity","maroon","BP",63,0
+"GO:2001235",5,94,0.000113063524402963,0.299561807905649,"positive regulation of apoptotic signaling pathway","maroon","BP",63,0
+"GO:0090200",3,24,0.000236204402113814,0.407723908444666,"positive regulation of release of cytochrome c from mitochondria","maroon","BP",63,0
+"GO:0035577",3,50,0.00208170085364365,0.876906841204697,"azurophil granule membrane","maroon","CC",63,0
+"GO:0005766",4,124,0.00363359188344488,0.876906841204697,"primary lysosome","maroon","CC",63,0
+"GO:0042582",4,124,0.00363359188344488,0.876906841204697,"azurophil granule","maroon","CC",63,0
+"GO:0030275",2,12,0.00163090778174144,0.621526741954195,"LRR domain binding","maroon","MF",63,0
+"GO:0061134",4,100,0.00166312664144572,0.621526741954195,"peptidase regulator activity","maroon","MF",63,0
+"GO:0005200",3,50,0.00208170085364365,0.621526741954195,"structural constituent of cytoskeleton","maroon","MF",63,0
+"GO:0032543",4,121,0.000952733771053964,1,"mitochondrial translation","mediumorchid","BP",45,0
+"GO:0070131",2,15,0.00131888078651927,1,"positive regulation of mitochondrial translation","mediumorchid","BP",45,0
+"GO:0140053",4,151,0.00215629953744655,1,"mitochondrial gene expression","mediumorchid","BP",45,0
+"GO:0005739",10,1295,0.0160846734960437,1,"mitochondrion","mediumorchid","CC",45,0
+"GO:0005844",2,58,0.0188058289216451,1,"polysome","mediumorchid","CC",45,0
+"GO:0044391",3,169,0.0233848847701966,1,"ribosomal subunit","mediumorchid","CC",45,0
+"GO:0003735",3,146,0.0159267116127956,1,"structural constituent of ribosome","mediumorchid","MF",45,0
+"GO:0019843",2,59,0.0194211530154244,1,"rRNA binding","mediumorchid","MF",45,0
+"GO:0004550",1,10,0.0358070628882149,1,"nucleoside diphosphate kinase activity","mediumorchid","MF",45,0
+"GO:0002376",15,1680,2.07206495410816e-05,0.07937636328082,"immune system process","mediumpurple2","BP",35,0
+"GO:0006954",8,453,2.9958997275267e-05,0.07937636328082,"inflammatory response","mediumpurple2","BP",35,0
+"GO:0006955",11,1061,0.000106616456533161,0.188320201056407,"immune response","mediumpurple2","BP",35,0
+"GO:0005887",8,601,0.000217511181478308,0.110926163963294,"integral component of plasma membrane","mediumpurple2","CC",35,0
+"GO:0031226",8,632,0.000306425867301918,0.110926163963294,"intrinsic component of plasma membrane","mediumpurple2","CC",35,0
+"GO:0005886",16,2544,0.000713963904831375,0.172303289032639,"plasma membrane","mediumpurple2","CC",35,0
+"GO:0004888",8,322,2.46643807092427e-06,0.00231845178666882,"transmembrane signaling receptor activity","mediumpurple2","MF",35,4
+"GO:0004930",5,122,2.20335983007623e-05,0.00609644046600806,"G protein-coupled receptor activity","mediumpurple2","MF",35,4
+"GO:0038023",8,444,2.59422998553534e-05,0.00609644046600806,"signaling receptor activity","mediumpurple2","MF",35,4
+"GO:0070527",6,46,1.36189889422424e-06,0.0024086370169328,"platelet aggregation","mediumpurple3","BP",96,155
+"GO:0009653",27,1330,1.85537651894484e-06,0.0024086370169328,"anatomical structure morphogenesis","mediumpurple3","BP",96,155
+"GO:0050896",59,4687,2.28359235453245e-06,0.0024086370169328,"response to stimulus","mediumpurple3","BP",96,155
+"GO:0031982",49,2450,7.15200710120429e-12,2.73501943528641e-09,"vesicle","mediumpurple3","CC",96,101
+"GO:0005576",43,1915,7.55530230742103e-12,2.73501943528641e-09,"extracellular region","mediumpurple3","CC",96,101
+"GO:0016020",71,5111,7.70265462987894e-11,1.85890731734412e-08,"membrane","mediumpurple3","CC",96,101
+"GO:0042802",28,1258,1.68067027494456e-07,0.000157983005844788,"identical protein binding","mediumpurple3","MF",96,21
+"GO:0050839",13,345,2.47071445931542e-06,0.00116123579587825,"cell adhesion molecule binding","mediumpurple3","MF",96,21
+"GO:0044877",20,858,7.44991729366976e-06,0.00208004693170677,"protein-containing complex binding","mediumpurple3","MF",96,21
+"GO:0006396",40,863,2.05574683833163e-07,0.00108934024963193,"RNA processing","midnightblue","BP",240,15
+"GO:0071704",170,6949,1.74523029546857e-06,0.00462398766784397,"organic substance metabolic process","midnightblue","BP",240,15
+"GO:0006397",23,410,4.87684871655441e-06,0.00695641463377347,"mRNA processing","midnightblue","BP",240,15
+"GO:0031974",127,4178,6.02525013181507e-10,1.45409369847804e-07,"membrane-enclosed lumen","midnightblue","CC",240,21
+"GO:0043233",127,4178,6.02525013181507e-10,1.45409369847804e-07,"organelle lumen","midnightblue","CC",240,21
+"GO:0070013",127,4178,6.02525013181507e-10,1.45409369847804e-07,"intracellular organelle lumen","midnightblue","CC",240,21
+"GO:0140658",6,27,1.05483724873935e-05,0.00560337396162275,"ATP-dependent chromatin remodeler activity","midnightblue","MF",240,27
+"GO:0008143",5,17,1.34964765701476e-05,0.00560337396162275,"poly(A) binding","midnightblue","MF",240,27
+"GO:0003723",49,1398,2.57825898559318e-05,0.00560337396162275,"RNA binding","midnightblue","MF",240,27
+"GO:0045087",10,513,0.000278118661542953,0.76358244210065,"innate immune response","navajowhite2","BP",64,0
+"GO:0061081",3,28,0.000394735579107404,0.76358244210065,"positive regulation of myeloid leukocyte cytokine production involved in immune response","navajowhite2","BP",64,0
+"GO:0032728",3,34,0.000705252313055179,0.76358244210065,"positive regulation of interferon-beta production","navajowhite2","BP",64,0
+"GO:0032991",34,3787,0.000141746451004797,0.102624430527473,"protein-containing complex","navajowhite2","CC",64,0
+"GO:0072562",3,44,0.00150446154728713,0.31979482459387,"blood microparticle","navajowhite2","CC",64,0
+"GO:0008076",2,13,0.00198191696251121,0.31979482459387,"voltage-gated potassium channel complex","navajowhite2","CC",64,0
+"GO:0008094",5,97,0.000141442777835623,0.0842169113515982,"ATP-dependent activity, acting on DNA","navajowhite2","MF",64,0
+"GO:0003723",18,1398,0.000179184917769358,0.0842169113515982,"RNA binding","navajowhite2","MF",64,0
+"GO:0003725",4,70,0.000462848664834625,0.101726989210452,"double-stranded RNA binding","navajowhite2","MF",64,0
+"GO:0016601",4,36,0.000777215627527917,1,"Rac protein signal transduction","orange","BP",144,0
+"GO:0031047",6,100,0.00109022989817532,1,"gene silencing by RNA","orange","BP",144,0
+"GO:0035020",3,19,0.00130637019657473,1,"regulation of Rac protein signal transduction","orange","BP",144,0
+"GO:0005925",8,309,0.0280714841602412,1,"focal adhesion","orange","CC",144,0
+"GO:0030055",8,311,0.029016439389861,1,"cell-substrate junction","orange","CC",144,0
+"GO:0045111",3,59,0.0312884248744689,1,"intermediate filament cytoskeleton","orange","CC",144,0
+"GO:0008143",2,17,0.0163279580670299,1,"poly(A) binding","orange","MF",144,0
+"GO:0035925",2,20,0.0222988026744348,1,"mRNA 3'-UTR AU-rich region binding","orange","MF",144,0
+"GO:0030371",2,22,0.0267041561583426,1,"translation repressor activity","orange","MF",144,0
+"GO:0061077",4,58,2.04550270663258e-05,0.10839118842446,"chaperone-mediated protein folding","orangered3","BP",35,0
+"GO:0006457",5,168,0.000101695719593764,0.242996861482268,"protein folding","orangered3","BP",35,0
+"GO:1904851",2,10,0.000345153693922905,0.242996861482268,"positive regulation of establishment of protein localization to telomere","orangered3","BP",35,0
+"GO:0070062",13,1317,3.32007035305656e-05,0.00646226590008407,"extracellular exosome","orangered3","CC",35,8
+"GO:1903561",13,1325,3.54170950892081e-05,0.00646226590008407,"extracellular vesicle","orangered3","CC",35,8
+"GO:0043230",13,1326,3.57031265198015e-05,0.00646226590008407,"extracellular organelle","orangered3","CC",35,8
+"GO:0044183",3,47,0.000309109172425308,0.216377296023605,"protein folding chaperone","orangered3","MF",35,0
+"GO:0016874",4,129,0.000460377225582137,0.216377296023605,"ligase activity","orangered3","MF",35,0
+"GO:0003723",11,1398,0.00117516985462764,0.368219887783327,"RNA binding","orangered3","MF",35,0
+"GO:0008150",93,9873,7.50481244594235e-05,0.201476567538073,"biological_process","orangered4","BP",99,0
+"GO:0051172",26,1531,0.000127598138653826,0.201476567538073,"negative regulation of nitrogen compound metabolic process","orangered4","BP",99,0
+"GO:0009987",90,9415,0.000129054751375818,0.201476567538073,"cellular process","orangered4","BP",99,0
+"GO:0043229",89,8527,6.65371629464697e-07,0.000303353334847087,"intracellular organelle","orangered4","CC",99,20
+"GO:0005622",93,9344,1.30141166205254e-06,0.000303353334847087,"intracellular anatomical structure","orangered4","CC",99,20
+"GO:0032991",53,3787,1.62073979705757e-06,0.000303353334847087,"protein-containing complex","orangered4","CC",99,20
+"GO:0003676",46,2840,2.09369798762138e-07,0.00019680761083641,"nucleic acid binding","orangered4","MF",99,13
+"GO:0003723",29,1398,8.64837052662498e-07,0.000406473414751374,"RNA binding","orangered4","MF",99,13
+"GO:0005488",93,9480,3.86304996782196e-06,0.00121042232325088,"binding","orangered4","MF",99,13
+"GO:0042221",45,2201,9.47824268825453e-08,0.000502252080050608,"response to chemical","paleturquoise","BP",117,81
+"GO:0010033",38,1726,2.36110440591759e-07,0.000625574612347864,"response to organic substance","paleturquoise","BP",117,81
+"GO:0070887",37,1723,6.83995646775818e-07,0.000926337167466371,"cellular response to chemical stimulus","paleturquoise","BP",117,81
+"GO:0071944",44,2684,6.13162280190018e-05,0.0306499883693729,"cell periphery","paleturquoise","CC",117,11
+"GO:0005886",42,2544,8.46684761584886e-05,0.0306499883693729,"plasma membrane","paleturquoise","CC",117,11
+"GO:0031252",10,269,0.000231269748196016,0.0423145902548829,"cell leading edge","paleturquoise","CC",117,11
+"GO:0046983",15,638,0.000979943642685151,0.27571698176853,"protein dimerization activity","paleturquoise","MF",117,0
+"GO:0030374",4,51,0.00134925552390546,0.27571698176853,"nuclear receptor coactivator activity","paleturquoise","MF",117,0
+"GO:0004553",4,54,0.00167076566003744,0.27571698176853,"hydrolase activity, hydrolyzing O-glycosyl compounds","paleturquoise","MF",117,0
+"GO:0006955",18,1061,7.07341661727822e-06,0.0294532192503513,"immune response","palevioletred3","BP",66,8
+"GO:0051649",21,1500,1.97619041513127e-05,0.0294532192503513,"establishment of localization in cell","palevioletred3","BP",66,8
+"GO:0001775",14,729,2.37846773936704e-05,0.0294532192503513,"cell activation","palevioletred3","BP",66,8
+"GO:0030141",16,562,2.76092150723953e-08,1.99890717124142e-05,"secretory granule","palevioletred3","CC",66,52
+"GO:0031410",26,1623,8.05959370124968e-08,2.01995145743686e-05,"cytoplasmic vesicle","palevioletred3","CC",66,52
+"GO:0097708",26,1626,8.36996460263892e-08,2.01995145743686e-05,"intracellular vesicle","palevioletred3","CC",66,52
+"GO:0016747",6,144,0.000114800881136707,0.0364413141409491,"acyltransferase activity, transferring groups other than amino-acyl groups","palevioletred3","MF",66,5
+"GO:0016811",4,48,0.000120627705374917,0.0364413141409491,"hydrolase activity, acting on carbon-nitrogen (but not peptide) bonds, in linear amides","palevioletred3","MF",66,5
+"GO:0004407",3,19,0.000132313048706506,0.0364413141409491,"histone deacetylase activity","palevioletred3","MF",66,5
+"GO:0015867",3,10,0.00276694177261655,1,"ATP transport","pink","BP",372,0
+"GO:1901655",7,64,0.00299352979503761,1,"cellular response to ketone","pink","BP",372,0
+"GO:0018345",4,22,0.00383327035803365,1,"protein palmitoylation","pink","BP",372,0
+"GO:0035253",3,10,0.00276694177261655,1,"ciliary rootlet","pink","CC",372,0
+"GO:0030176",10,122,0.00373070592691851,1,"integral component of endoplasmic reticulum membrane","pink","CC",372,0
+"GO:0031227",10,126,0.00469404654509959,1,"intrinsic component of endoplasmic reticulum membrane","pink","CC",372,0
+"GO:0015605",5,24,0.000635126794739346,0.597019187054985,"organophosphate ester transmembrane transporter activity","pink","MF",372,0
+"GO:0015215",4,20,0.00266215836139243,0.901861829812007,"nucleotide transmembrane transporter activity","pink","MF",372,0
+"GO:0015932",5,35,0.00369999806212231,0.901861829812007,"nucleobase-containing compound transmembrane transporter activity","pink","MF",372,0
+"GO:0051453",3,58,0.00062607814446728,1,"regulation of intracellular pH","plum","BP",36,0
+"GO:0030641",3,62,0.0007612790929874,1,"regulation of cellular pH","plum","BP",36,0
+"GO:0006885",3,64,0.000835315347365169,1,"regulation of pH","plum","BP",36,0
+"GO:0033176",3,19,2.12551816857502e-05,0.0153887515404831,"proton-transporting V-type ATPase complex","plum","CC",36,1
+"GO:0016469",3,39,0.000192605056695024,0.069142826563786,"proton-transporting two-sector ATPase complex","plum","CC",36,1
+"GO:0005765",6,337,0.000382004566650751,0.069142826563786,"lysosomal membrane","plum","CC",36,1
+"GO:0009678",3,17,1.49757479538664e-05,0.00351930076915861,"pyrophosphate hydrolysis-driven proton transmembrane transporter activity","plum","MF",36,5
+"GO:0042625",3,17,1.49757479538664e-05,0.00351930076915861,"ATPase-coupled ion transmembrane transporter activity","plum","MF",36,5
+"GO:0044769",3,17,1.49757479538664e-05,0.00351930076915861,"ATPase activity, coupled to transmembrane movement of ions, rotational mechanism","plum","MF",36,5
+"GO:0006396",23,863,5.71600969550485e-07,0.00302891353764802,"RNA processing","plum1","BP",104,20
+"GO:0034660",17,535,2.09694250864001e-06,0.00427849714680521,"ncRNA metabolic process","plum1","BP",104,20
+"GO:0022613",15,424,2.42224786571346e-06,0.00427849714680521,"ribonucleoprotein complex biogenesis","plum1","BP",104,20
+"GO:0032991",61,3787,2.69462111095958e-09,1.95090568433474e-06,"protein-containing complex","plum1","CC",104,27
+"GO:0005622",100,9344,1.12209212624182e-08,4.06197349699539e-06,"intracellular anatomical structure","plum1","CC",104,27
+"GO:0140513",28,1078,4.14475319227808e-08,1.00026710373644e-05,"nuclear protein-containing complex","plum1","CC",104,27
+"GO:0003723",42,1398,1.99806640200488e-14,1.87818241788459e-11,"RNA binding","plum1","MF",104,31
+"GO:1901363",66,4054,1.22853367202748e-10,5.77410825852915e-08,"heterocyclic compound binding","plum1","MF",104,31
+"GO:0097159",66,4089,1.86232031518779e-10,5.83527032092174e-08,"organic cyclic compound binding","plum1","MF",104,31
+"GO:0008150",68,9873,3.1329260292083e-06,0.0166013750287748,"biological_process","plum2","BP",69,2
+"GO:0009987",66,9415,1.20032518574833e-05,0.031802615796402,"cellular process","plum2","BP",69,2
+"GO:0010821",6,122,5.87726895038207e-05,0.103812160560249,"regulation of mitochondrion organization","plum2","BP",69,2
+"GO:0005622",68,9344,8.75561402988102e-08,6.33906455763386e-05,"intracellular anatomical structure","plum2","CC",69,24
+"GO:0043227",65,8463,1.8066701762867e-07,6.54014603815786e-05,"membrane-bounded organelle","plum2","CC",69,24
+"GO:0005737",61,7592,5.73091451811275e-07,0.000138306070370454,"cytoplasm","plum2","CC",69,24
+"GO:0005488",68,9480,2.24758174580912e-07,0.000211272684106057,"binding","plum2","MF",69,7
+"GO:0003674",69,10086,7.39995741187216e-07,0.000347797998357991,"molecular_function","plum2","MF",69,7
+"GO:0005515",62,8464,2.5731109280192e-05,0.00806241424112682,"protein binding","plum2","MF",69,7
+"GO:0006612",12,93,1.12647052788626e-05,0.0294597704861805,"protein targeting to membrane","purple","BP",349,14
+"GO:0006613",6,21,1.83284384200398e-05,0.0294597704861805,"cotranslational protein targeting to membrane","purple","BP",349,14
+"GO:0071702",72,1592,2.61806326256393e-05,0.0294597704861805,"organic substance transport","purple","BP",349,14
+"GO:0005622",298,9344,3.44245283351144e-06,0.00249233585146228,"intracellular anatomical structure","purple","CC",349,17
+"GO:0043227",274,8463,1.43736967542069e-05,0.0052032782250229,"membrane-bounded organelle","purple","CC",349,17
+"GO:0030134",9,65,8.11417238448155e-05,0.0152449156606985,"COPII-coated ER to Golgi transport vesicle","purple","CC",349,17
+"GO:0017111",30,470,2.59338682854057e-05,0.0197620782665041,"ribonucleoside triphosphate phosphatase activity","purple","MF",349,11
+"GO:0140662",6,28,0.000107669545143538,0.0197620782665041,"ATP-dependent protein folding chaperone","purple","MF",349,11
+"GO:0019001",19,259,0.000139433700340575,0.0197620782665041,"guanyl nucleotide binding","purple","MF",349,11
+"GO:0015669",8,10,8.47886385330938e-11,4.49294995586864e-07,"gas transport","red","BP",430,66
+"GO:0042744",9,15,2.84119880564242e-10,7.52775623554958e-07,"hydrogen peroxide catabolic process","red","BP",430,66
+"GO:0042743",10,29,2.57435596451371e-08,4.54717075198605e-05,"hydrogen peroxide metabolic process","red","BP",430,66
+"GO:0005829",193,3916,3.55815587785832e-09,2.57610485556942e-06,"cytosol","red","CC",430,3
+"GO:0005737",311,7592,8.26977694799371e-07,0.000299365925517372,"cytoplasm","red","CC",430,3
+"GO:0030863",11,64,1.11316213563006e-05,0.00268643128732054,"cortical cytoskeleton","red","CC",430,3
+"GO:0016684",11,35,1.55112346877003e-08,1.45805606064383e-05,"oxidoreductase activity, acting on peroxide as acceptor","red","MF",430,9
+"GO:0004601",10,33,1.04985344533136e-07,4.93431119305738e-05,"peroxidase activity","red","MF",430,9
+"GO:0016209",10,50,6.85820107298515e-06,0.00214890300286868,"antioxidant activity","red","MF",430,9
+"GO:0036296",4,18,0.000120663048292703,0.425484697335664,"response to increased oxygen levels","royalblue","BP",183,0
+"GO:0000910",9,135,0.000176194995997119,0.425484697335664,"cytokinesis","royalblue","BP",183,0
+"GO:0045736",4,23,0.000329549248239432,0.425484697335664,"negative regulation of cyclin-dependent protein serine/threonine kinase activity","royalblue","BP",183,0
+"GO:0012505",67,2972,8.47153354087477e-05,0.0613339028359334,"endomembrane system","royalblue","CC",183,0
+"GO:0031984",29,998,0.000331200402817117,0.119367848301781,"organelle subcompartment","royalblue","CC",183,0
+"GO:0005876",6,68,0.000494618155946608,0.119367848301781,"spindle microtubule","royalblue","CC",183,0
+"GO:0019003",4,52,0.00722281013260487,1,"GDP binding","royalblue","MF",183,0
+"GO:0003925",3,29,0.008775838226691,1,"G protein activity","royalblue","MF",183,0
+"GO:0004861",2,10,0.00906239796724719,1,"cyclin-dependent protein serine/threonine kinase inhibitor activity","royalblue","MF",183,0
+"GO:0043933",34,1260,1.34238412414464e-07,0.000686038458554302,"protein-containing complex organization","saddlebrown","BP",129,20
+"GO:0065003",31,1109,2.58931292151086e-07,0.000686038458554302,"protein-containing complex assembly","saddlebrown","BP",129,20
+"GO:0022613",18,424,3.96870486022531e-07,0.000701005568477798,"ribonucleoprotein complex biogenesis","saddlebrown","BP",129,20
+"GO:0098798",13,260,3.12372003943665e-06,0.00135914132334847,"mitochondrial protein-containing complex","saddlebrown","CC",129,39
+"GO:0005743",16,408,5.15109197531547e-06,0.00135914132334847,"mitochondrial inner membrane","saddlebrown","CC",129,39
+"GO:0005852",4,13,7.5090680847982e-06,0.00135914132334847,"eukaryotic translation initiation factor 3 complex","saddlebrown","CC",129,39
+"GO:0003743",7,47,5.06961139358697e-07,0.000476543470997175,"translation initiation factor activity","saddlebrown","MF",129,7
+"GO:0003723",32,1398,1.22628560260663e-05,0.00393600991894946,"RNA binding","saddlebrown","MF",129,7
+"GO:0008135",7,75,1.25617337838813e-05,0.00393600991894946,"translation factor activity, RNA binding","saddlebrown","MF",129,7
+"GO:0008150",248,9873,1.40956577905586e-08,7.46928906321702e-05,"biological_process","salmon","BP",269,8
+"GO:0044238",181,6626,2.64843386145686e-06,0.00453753149738402,"primary metabolic process","salmon","BP",269,8
+"GO:0071704",187,6949,3.9849359841423e-06,0.00453753149738402,"organic substance metabolic process","salmon","BP",269,8
+"GO:0005575",256,10217,3.31687678811576e-10,2.40141879459581e-07,"cellular_component","salmon","CC",269,3
+"GO:0110165",252,10147,1.67851232090953e-08,6.07621460169251e-06,"cellular anatomical entity","salmon","CC",269,3
+"GO:0005622",230,9344,3.67347589716037e-05,0.00886532183181369,"intracellular anatomical structure","salmon","CC",269,3
+"GO:0003674",255,10086,1.06818245958345e-10,1.00409151200844e-07,"molecular_function","salmon","MF",269,5
+"GO:0003824",123,3597,3.80889379549124e-09,1.79018008388088e-06,"catalytic activity","salmon","MF",269,5
+"GO:0005488",233,9480,2.53408077092084e-05,0.0079401197488853,"binding","salmon","MF",269,5
+"GO:0033630",2,11,0.00154069832836399,1,"positive regulation of cell adhesion mediated by integrin","salmon4","BP",67,0
+"GO:0033631",2,12,0.00184238143668108,1,"cell-cell adhesion mediated by integrin","salmon4","BP",67,0
+"GO:0046629",2,18,0.00418238007084542,1,"gamma-delta T cell activation","salmon4","BP",67,0
+"GO:0031526",2,26,0.00863993247626539,1,"brush border membrane","salmon4","CC",67,0
+"GO:0042101",2,38,0.0179265224123896,1,"T cell receptor complex","salmon4","CC",67,0
+"GO:0001772",2,40,0.0197528305944813,1,"immunological synapse","salmon4","CC",67,0
+"GO:0008266",2,18,0.00418238007084542,1,"poly(U) RNA binding","salmon4","MF",67,0
+"GO:0001217",5,201,0.00460826664304624,1,"DNA-binding transcription repressor activity","salmon4","MF",67,0
+"GO:0008187",2,21,0.00568077415472665,1,"poly-pyrimidine tract binding","salmon4","MF",67,0
+"GO:0050913",4,10,1.15084794245718e-06,0.00475904474887667,"sensory perception of bitter taste","sienna3","BP",109,3
+"GO:0050907",4,11,1.79620484954771e-06,0.00475904474887667,"detection of chemical stimulus involved in sensory perception","sienna3","BP",109,3
+"GO:0050909",4,13,3.83916239808359e-06,0.00678124051581498,"sensory perception of taste","sienna3","BP",109,3
+"GO:0060170",3,31,0.00250110136294242,0.771071850806715,"ciliary membrane","sienna3","CC",109,0
+"GO:0097525",4,65,0.00255745138495463,0.771071850806715,"spliceosomal snRNP complex","sienna3","CC",109,0
+"GO:0030532",4,75,0.00429319081478314,0.771071850806715,"small nuclear ribonucleoprotein complex","sienna3","CC",109,0
+"GO:0004930",5,122,0.00444370359597567,1,"G protein-coupled receptor activity","sienna3","MF",109,0
+"GO:0004843",3,70,0.0237925320819873,1,"cysteine-type deubiquitinase activity","sienna3","MF",109,0
+"GO:0101005",3,75,0.0284429513360648,1,"deubiquitinase activity","sienna3","MF",109,0
+"GO:0008150",132,9873,2.69407530452067e-09,1.4275905038655e-05,"biological_process","skyblue","BP",136,72
+"GO:0009987",128,9415,1.83734815925479e-08,4.86805394794556e-05,"cellular process","skyblue","BP",136,72
+"GO:0050789",101,6500,1.45621136000238e-07,0.000257215466555087,"regulation of biological process","skyblue","BP",136,72
+"GO:0005575",132,10217,1.44454183026338e-07,0.000104584828511068,"cellular_component","skyblue","CC",136,32
+"GO:0043227",118,8463,5.57103605424169e-07,0.000167645650277995,"membrane-bounded organelle","skyblue","CC",136,32
+"GO:0005737",110,7592,6.94664296732023e-07,0.000167645650277995,"cytoplasm","skyblue","CC",136,32
+"GO:0003674",130,10086,1.06375398292362e-06,0.000999928743948205,"molecular_function","skyblue","MF",136,4
+"GO:0005515",115,8464,1.24915651124895e-05,0.00587103560287008,"protein binding","skyblue","MF",136,4
+"GO:0005342",6,77,0.000197869891232625,0.0464994244396669,"organic acid transmembrane transporter activity","skyblue","MF",136,4
+"GO:0043368",2,31,0.00404082632865274,1,"positive T cell selection","skyblue1","BP",38,0
+"GO:0045058",2,41,0.00698950526754037,1,"T cell selection","skyblue1","BP",38,0
+"GO:0006334",2,60,0.0145451756801127,1,"nucleosome assembly","skyblue1","BP",38,0
+"GO:0098552",4,354,0.0226426711857233,1,"side of membrane","skyblue1","CC",38,0
+"GO:0044214",1,10,0.0303139946808688,1,"spanning component of plasma membrane","skyblue1","CC",38,0
+"GO:0101019",1,10,0.0303139946808688,1,"nucleolar exosome (RNase complex)","skyblue1","CC",38,0
+"GO:0030159",2,39,0.00634054301013046,1,"signaling receptor complex adaptor activity","skyblue1","MF",38,0
+"GO:0001540",2,43,0.00766735038543974,1,"amyloid-beta binding","skyblue1","MF",38,0
+"GO:0035591",2,66,0.017424814872827,1,"signaling adaptor activity","skyblue1","MF",38,0
+"GO:1900120",2,10,0.000522016435715026,1,"regulation of receptor binding","skyblue2","BP",43,0
+"GO:0006446",3,71,0.00189787052683998,1,"regulation of translational initiation","skyblue2","BP",43,0
+"GO:0045948",2,23,0.00285191885998594,1,"positive regulation of translational initiation","skyblue2","BP",43,0
+"GO:0042101",2,38,0.00766735038543975,1,"T cell receptor complex","skyblue2","CC",43,0
+"GO:0034708",2,83,0.0336406406329226,1,"methyltransferase complex","skyblue2","CC",43,0
+"GO:0097504",1,10,0.0342404797130289,1,"Gemini of coiled bodies","skyblue2","CC",43,0
+"GO:1904047",2,13,0.000898853418183613,0.844922213092596,"S-adenosyl-L-methionine binding","skyblue2","MF",43,0
+"GO:0016810",3,82,0.00286373003456451,1,"hydrolase activity, acting on carbon-nitrogen (but not peptide) bonds","skyblue2","MF",43,0
+"GO:1901681",3,107,0.00604361433766528,1,"sulfur compound binding","skyblue2","MF",43,0
+"GO:0007596",14,131,4.48071758015145e-12,1.19906493881344e-08,"blood coagulation","skyblue3","BP",105,166
+"GO:0050817",14,132,4.97769361482183e-12,1.19906493881344e-08,"coagulation","skyblue3","BP",105,166
+"GO:0007599",14,135,6.78844086891927e-12,1.19906493881344e-08,"hemostasis","skyblue3","BP",105,166
+"GO:0031091",14,52,5.59482240964083e-18,4.05065142457996e-15,"platelet alpha granule","skyblue3","CC",105,61
+"GO:0071944",61,2684,4.99152464662821e-16,1.80693192207941e-13,"cell periphery","skyblue3","CC",105,61
+"GO:0005886",54,2544,1.98851149083987e-12,4.79894106456022e-10,"plasma membrane","skyblue3","CC",105,61
+"GO:0005178",8,74,1.95455499976579e-07,0.000183728169977984,"integrin binding","skyblue3","MF",105,19
+"GO:0005102",19,629,1.20761504816517e-06,0.00056757907263763,"signaling receptor binding","skyblue3","MF",105,19
+"GO:0019001",11,259,1.20308356435594e-05,0.00254341570615867,"guanyl nucleotide binding","skyblue3","MF",105,19
+"GO:0034085",4,12,3.55132041760258e-06,0.018818446892876,"establishment of sister chromatid cohesion","steelblue","BP",117,1
+"GO:0090068",9,160,2.03131983342419e-05,0.0521976862352986,"positive regulation of cell cycle process","steelblue","BP",117,1
+"GO:1901655",6,64,3.02069520731752e-05,0.0521976862352986,"cellular response to ketone","steelblue","BP",117,1
+"GO:0019898",8,196,0.000538478604740039,0.101796154016787,"extrinsic component of membrane","steelblue","CC",117,0
+"GO:0031974",57,4178,0.000562409690700483,0.101796154016787,"membrane-enclosed lumen","steelblue","CC",117,0
+"GO:0043233",57,4178,0.000562409690700483,0.101796154016787,"organelle lumen","steelblue","CC",117,0
+"GO:0005544",4,19,2.64191579464671e-05,0.0248340084696791,"calcium-dependent phospholipid binding","steelblue","MF",117,1
+"GO:0050321",3,17,0.000509307787390509,0.239374660073539,"tau-protein kinase activity","steelblue","MF",117,1
+"GO:0004553",4,54,0.00167076566003744,0.346447395510135,"hydrolase activity, hydrolyzing O-glycosyl compounds","steelblue","MF",117,1
+"GO:0048871",20,277,2.78439294031629e-05,0.063891352751336,"multicellular organismal homeostasis","tan","BP",315,0
+"GO:0023052",114,3247,5.32733537852121e-05,0.063891352751336,"signaling","tan","BP",315,0
+"GO:0043408",23,362,5.32947244201919e-05,0.063891352751336,"regulation of MAPK cascade","tan","BP",315,0
+"GO:0035580",8,44,1.29128656747295e-05,0.00644238072649899,"specific granule lumen","tan","CC",315,4
+"GO:0071944",100,2684,1.77966318411574e-05,0.00644238072649899,"cell periphery","tan","CC",315,4
+"GO:0005886",94,2544,5.07643940108312e-05,0.0122511404212806,"plasma membrane","tan","CC",315,4
+"GO:0016773",27,460,4.77404329645776e-05,0.0321236028415695,"phosphotransferase activity, alcohol group as acceptor","tan","MF",315,3
+"GO:0016301",28,496,6.83480911522755e-05,0.0321236028415695,"kinase activity","tan","MF",315,3
+"GO:0008484",4,11,0.000118254035946106,0.0370529312631132,"sulfuric ester hydrolase activity","tan","MF",315,3
+"GO:0042113",18,213,5.14570428132409e-17,2.72670869867363e-13,"B cell activation","thistle1","BP",68,33
+"GO:0050853",9,57,1.93756112912714e-11,5.13356821162236e-08,"B cell receptor signaling pathway","thistle1","BP",68,33
+"GO:0042100",9,66,7.66824856212616e-11,1.35446830435688e-07,"B cell proliferation","thistle1","BP",68,33
+"GO:0005887",20,601,3.62170885997552e-11,2.62211721462228e-08,"integral component of plasma membrane","thistle1","CC",68,11
+"GO:0031226",20,632,8.92508828975189e-11,3.23088196089018e-08,"intrinsic component of plasma membrane","thistle1","CC",68,11
+"GO:0009986",14,400,2.74047557950954e-08,6.61368106521635e-06,"cell surface","thistle1","CC",68,11
+"GO:0004888",12,322,1.55765733874822e-07,0.000146419789842333,"transmembrane signaling receptor activity","thistle1","MF",68,3
+"GO:0038023",13,444,7.1470075715069e-07,0.000223939570573883,"signaling receptor activity","thistle1","MF",68,3
+"GO:0060089",13,444,7.1470075715069e-07,0.000223939570573883,"molecular transducer activity","thistle1","MF",68,3
+"GO:0050900",11,226,3.65188138034114e-08,0.000193513194344277,"leukocyte migration","thistle2","BP",68,3
+"GO:0002376",23,1680,1.6987810819299e-05,0.0415301804509698,"immune system process","thistle2","BP",68,3
+"GO:0061756",4,31,2.35120855544271e-05,0.0415301804509698,"leukocyte adhesion to vascular endothelial cell","thistle2","BP",68,3
+"GO:0016021",27,2392,7.95286119829892e-05,0.0220389134255025,"integral component of membrane","thistle2","CC",68,14
+"GO:0016020",44,5111,8.14381226033603e-05,0.0220389134255025,"membrane","thistle2","CC",68,14
+"GO:0031224",27,2444,0.000116602921546494,0.0220389134255025,"intrinsic component of membrane","thistle2","CC",68,14
+"GO:0005488",65,9480,2.22771265399248e-05,0.0209404989475293,"binding","thistle2","MF",68,1
+"GO:0003674",66,10086,0.000122294351978178,0.0574783454297437,"molecular_function","thistle2","MF",68,1
+"GO:0005515",59,8464,0.000411352011369993,0.128890296895931,"protein binding","thistle2","MF",68,1
+"GO:0006357",251,1628,5.32661459057596e-18,2.8225730715462e-14,"regulation of transcription by RNA polymerase II","turquoise","BP",1145,33
+"GO:0090304",452,3529,3.74140937497957e-17,9.91286413900837e-14,"nucleic acid metabolic process","turquoise","BP",1145,33
+"GO:0006366",256,1702,5.88587010093128e-17,1.0396408554945e-13,"transcription by RNA polymerase II","turquoise","BP",1145,33
+"GO:0005634",590,5293,2.71652119554703e-10,1.96676134557605e-07,"nucleus","turquoise","CC",1145,3
+"GO:0030992",8,15,1.87269483637219e-05,0.00677915530766733,"intraciliary transport particle B","turquoise","CC",1145,3
+"GO:0005687",6,11,0.000190771618715167,0.0460395506499271,"U4 snRNP","turquoise","CC",1145,3
+"GO:0003700",194,767,8.03982176976233e-42,7.55743246357659e-39,"DNA-binding transcription factor activity","turquoise","MF",1145,17
+"GO:0000981",187,737,1.87617894566987e-40,8.81804104464839e-38,"DNA-binding transcription factor activity, RNA polymerase II-specific","turquoise","MF",1145,17
+"GO:0000977",195,797,8.94813755928754e-40,2.80374976857676e-37,"RNA polymerase II transcription regulatory region sequence-specific DNA binding","turquoise","MF",1145,17
+"GO:0008150",111,9873,3.36450294184915e-06,0.0056574706442665,"biological_process","violet","BP",117,15
+"GO:0051276",16,442,3.93920219261052e-06,0.0056574706442665,"chromosome organization","violet","BP",117,15
+"GO:0009987",108,9415,4.11692226014604e-06,0.0056574706442665,"cellular process","violet","BP",117,15
+"GO:0000781",10,131,4.29875344571344e-07,0.000311229749469653,"chromosome, telomeric region","violet","CC",117,21
+"GO:0005622",108,9344,2.21915773638324e-06,0.000583487884984938,"intracellular anatomical structure","violet","CC",117,21
+"GO:0031981",56,3458,3.45122375790054e-06,0.000583487884984938,"nuclear lumen","violet","CC",117,21
+"GO:0140640",18,493,8.10549348344675e-07,0.000761916387443994,"catalytic activity, acting on a nucleic acid","violet","MF",117,34
+"GO:0008094",8,97,3.61411012120837e-06,0.00169863175696793,"ATP-dependent activity, acting on DNA","violet","MF",117,34
+"GO:0140657",14,378,1.28714653157465e-05,0.00365947575401908,"ATP-dependent activity","violet","MF",117,34
+"GO:0001934",20,402,1.50171206593699e-08,7.95757223740009e-05,"positive regulation of protein phosphorylation","white","BP",136,120
+"GO:0042327",20,446,8.39873216018829e-08,0.000222524408584189,"positive regulation of phosphorylation","white","BP",136,120
+"GO:0010646",46,1959,1.6206928068161e-07,0.000261990352820719,"regulation of cell communication","white","BP",136,120
+"GO:0005886",52,2544,1.52740240858708e-06,0.000611552470476056,"plasma membrane","white","CC",136,36
+"GO:0016020",83,5111,2.53770928033069e-06,0.000611552470476056,"membrane","white","CC",136,36
+"GO:0005829",69,3916,2.62903674139378e-06,0.000611552470476056,"cytosol","white","CC",136,36
+"GO:0016773",16,460,4.44517973606553e-05,0.0351576703959987,"phosphotransferase activity, alcohol group as acceptor","white","MF",136,5
+"GO:0016301",16,496,0.00010813673441228,0.0351576703959987,"kinase activity","white","MF",136,5
+"GO:0004674",12,307,0.000143457775673535,0.0351576703959987,"protein serine/threonine kinase activity","white","MF",136,5
+"GO:0001819",34,310,7.5884176841325e-07,0.00402110253082181,"positive regulation of cytokine production","yellow","BP",542,124
+"GO:0051707",65,845,5.41655423071089e-06,0.00568029548117722,"response to other organism","yellow","BP",542,124
+"GO:0043207",65,846,5.63200771735039e-06,0.00568029548117722,"response to external biotic stimulus","yellow","BP",542,124
+"GO:0031410",146,1623,1.20697878154284e-18,5.18505286740557e-16,"cytoplasmic vesicle","yellow","CC",542,54
+"GO:0097708",146,1626,1.43233504624463e-18,5.18505286740557e-16,"intracellular vesicle","yellow","CC",542,54
+"GO:0099503",76,648,1.62051576710846e-15,3.91084471795507e-13,"secretory vesicle","yellow","CC",542,54
+"GO:0031625",26,250,3.87126850080841e-05,0.0186229933977198,"ubiquitin protein ligase binding","yellow","MF",542,8
+"GO:0044389",27,265,3.96233902079145e-05,0.0186229933977198,"ubiquitin-like protein ligase binding","yellow","MF",542,8
+"GO:0019003",10,52,7.20796576924004e-05,0.0225849594102855,"GDP binding","yellow","MF",542,8
+"GO:0019646",10,82,8.84568807576764e-14,2.74107605104422e-10,"aerobic electron transport chain","yellow4","BP",41,64
+"GO:0006119",11,123,1.46727410730428e-13,2.74107605104422e-10,"oxidative phosphorylation","yellow4","BP",41,64
+"GO:0042773",10,89,2.06912704362651e-13,2.74107605104422e-10,"ATP synthesis coupled electron transport","yellow4","BP",41,64
+"GO:0098803",10,75,3.48296414424124e-14,2.17133204594348e-11,"respiratory chain complex","yellow4","CC",41,30
+"GO:0005746",10,79,5.99815482304829e-14,2.17133204594348e-11,"mitochondrial respirasome","yellow4","CC",41,30
+"GO:0070469",10,85,1.28500721916399e-13,3.10115075558243e-11,"respirasome","yellow4","CC",41,30
+"GO:0015453",10,63,5.5197164167106e-15,5.18853343170797e-12,"oxidoreduction-driven active transmembrane transporter activity","yellow4","MF",41,29
+"GO:0009055",10,97,5.02441168003427e-13,2.36147348961611e-10,"electron transfer activity","yellow4","MF",41,29
+"GO:0015399",10,120,4.39857215027749e-12,1.37821927375361e-09,"primary active transmembrane transporter activity","yellow4","MF",41,29
+"GO:0008150",106,9873,7.47887544631179e-08,0.000396305609900062,"biological_process","yellowgreen","BP",109,11
+"GO:0071704",86,6949,5.21854273331913e-07,0.00136257573554848,"organic substance metabolic process","yellowgreen","BP",109,11
+"GO:0008152",88,7260,7.71414834241447e-07,0.00136257573554848,"metabolic process","yellowgreen","BP",109,11
+"GO:0043227",104,8463,2.53148165994956e-12,1.83279272180348e-09,"membrane-bounded organelle","yellowgreen","CC",109,39
+"GO:0043226",104,8819,1.18822052389504e-10,4.30135829650006e-08,"organelle","yellowgreen","CC",109,39
+"GO:0043231",99,8028,3.34963812354761e-10,8.08379333816156e-08,"intracellular membrane-bounded organelle","yellowgreen","CC",109,39
+"GO:0003824",62,3597,1.14140534844939e-09,7.04773282175306e-07,"catalytic activity","yellowgreen","MF",109,32
+"GO:0005488",106,9480,1.49951762164959e-09,7.04773282175306e-07,"binding","yellowgreen","MF",109,32
+"GO:1901363",61,4054,4.79340020025131e-07,0.00011733927899641,"heterocyclic compound binding","yellowgreen","MF",109,32

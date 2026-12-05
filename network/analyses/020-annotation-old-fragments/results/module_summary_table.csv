@@ -1,0 +1,72 @@
+"module","n_genes","hub1","hub1_kME","top_BP","top_BP_fdr","nsig_BP","top_CC","top_CC_fdr","nsig_CC","top_MF","top_MF_fdr","nsig_MF","any_sig"
+"antiquewhite4",53,"TESPA1",0.9196,"T cell differentiation",0.132,0,"axon terminus",1,0,"nuclear steroid receptor activity",0.909,0,FALSE
+"bisque4",70,"DDX58",0.9333,"defense response to virus",1.05e-32,124,"cytoplasm",0.00129,3,"double-stranded RNA binding",1.63e-07,26,TRUE
+"black",392,"SELT",0.9491,"cellular oxidant detoxification",0.243,0,"Sin3 complex",1,0,"oxidoreductase activity, acting on a sulfur group of donors, NAD(P) as acceptor",0.00648,3,TRUE
+"blue",943,"ABCE1",0.953,"tRNA metabolic process",0.00112,3,"T cell receptor complex",3.08e-09,4,"antigen binding",0.0273,3,TRUE
+"brown",588,"ARID1B",0.9404,"neural retina development",0.592,0,"cell cortex region",1,0,"histone-lysine N-methyltransferase activity",0.409,0,FALSE
+"brown4",79,"AQP9",0.933,"inflammatory response",0.0277,1,"intrinsic component of membrane",0.000426,4,"cytokine receptor binding",0.387,0,TRUE
+"coral1",54,"AKAP13",0.9439,"immunological synapse formation",0.0935,0,"late endosome",0.514,0,"RNA cap binding",0.786,0,FALSE
+"coral2",51,"ADCK4",0.8986,"small molecule biosynthetic process",0.972,0,"growth cone",0.375,0,"nuclear retinoid X receptor binding",0.341,0,FALSE
+"cyan",247,"COX7C",0.9574,"cytoplasmic translation",6.62e-13,62,"ribosome",3.1e-22,61,"structural constituent of ribosome",4.47e-24,18,TRUE
+"darkgreen",158,"MRPS12",0.8333,"dolichol-linked oligosaccharide biosynthetic process",0.18,0,"mitochondrial inner membrane",2.29e-05,13,"protein binding",0.0535,0,TRUE
+"darkgrey",147,"NCOR1",0.9505,"regulation of cellular process",0.00094,111,"intracellular non-membrane-bounded organelle",1.59e-06,20,"protein binding",0.000972,10,TRUE
+"darkmagenta",109,"ZNF638",0.9473,"appendage development",0.235,0,"cytosol",0.0521,0,"phosphatase activator activity",0.0188,2,TRUE
+"darkolivegreen",112,"PLEKHA1",0.9069,"regulation of T cell differentiation in thymus",0.0937,0,"cell projection membrane",1,0,"phosphoric ester hydrolase activity",1,0,FALSE
+"darkorange",140,"GCN1L1",0.9289,"biological_process",0.000275,2,"cellular_component",0.000326,8,"molecular_function",9.72e-05,9,TRUE
+"darkorange2",82,"TAOK1",0.9428,"biological regulation",0.000856,3,"cytosol",0.0207,3,"protein kinase activity",0.0345,1,TRUE
+"darkred",176,"ARHGAP26",0.9586,"regulation of neutrophil migration",0.465,0,"axon",0.072,0,"GTPase activator activity",0.0161,1,TRUE
+"darkseagreen4",57,"DOCK10",0.9437,"ncRNA metabolic process",0.487,0,"small-subunit processome",0.431,0,"calcium-dependent protein kinase C activity",0.741,0,FALSE
+"darkslateblue",70,"RPGRIP1L",0.88,"cilium assembly",0.000266,7,"cilium",0.0028,5,"Hsp70 protein binding",1,0,TRUE
+"darkturquoise",153,"SLC27A5",0.8837,"activation of GTPase activity",1,0,"cluster of actin-based cell projections",0.234,0,"monosaccharide transmembrane transporter activity",1,0,FALSE
+"floralwhite",83,"PLCG1",0.894,"response to stimulus",1,0,"T cell receptor complex",0.00368,1,"transmembrane receptor protein tyrosine kinase activity",1,0,TRUE
+"green",435,"SZT2",0.9368,"entrainment of circadian clock by photoperiod",1,0,"Swr1 complex",0.81,0,"transcription coregulator binding",0.172,0,FALSE
+"greenyellow",335,"CREBBP",0.9466,"cellular response to transforming growth factor beta stimulus",0.3,0,"early endosome",0.254,0,"transcription coactivator activity",0.249,0,FALSE
+"grey60",218,"PCNXL3",0.9288,"regulation of protein secretion",0.686,0,"integral component of postsynaptic specialization membrane",0.411,0,"calcium-dependent protein binding",1,0,FALSE
+"honeydew1",58,"MBD3",0.9237,"autophagy",0.626,0,"protein-containing complex",0.452,0,"molecular_function",1,0,FALSE
+"ivory",84,"RXRA",0.9288,"response to organic substance",0.000167,24,"cell periphery",6.78e-06,21,"molecular_function",0.0425,1,TRUE
+"lavenderblush3",61,"S1PR5",0.9277,"cell killing",6.34e-06,22,"cytolytic granule",2.23e-06,7,"transmembrane signaling receptor activity",4.12e-05,8,TRUE
+"lightcoral",30,"ATXN7L3",0.9196,"lysosome localization",1,0,"cell cortex",0.709,0,"methylated histone binding",0.239,0,FALSE
+"lightcyan",226,"NAV1",0.9455,"chemical homeostasis within a tissue",0.00737,4,"anchoring junction",0.00055,8,"extracellular matrix structural constituent",0.282,0,TRUE
+"lightcyan1",89,"ADAT2",0.8332,"regulation of cholesterol metabolic process",1,0,"apical part of cell",1,0,"metallopeptidase activity",1,0,FALSE
+"lightgreen",217,"RPS8",0.9523,"cytoplasmic translation",9.75e-42,27,"ribosomal subunit",1.28e-51,44,"structural constituent of ribosome",2.56e-52,7,TRUE
+"lightpink4",62,"NCF2",0.9416,"cellular response to chemical stimulus",0.00143,9,"secretory granule membrane",0.0364,15,"NAD+ nucleosidase activity",0.0104,7,TRUE
+"lightsteelblue",33,"RNF20",0.9328,"RNA splicing",0.149,0,"spliceosomal complex",0.0417,6,"RNA binding",0.0202,2,TRUE
+"lightsteelblue1",91,"AAMP",0.8999,"primary metabolic process",0.185,0,"cytoplasm",0.0032,21,"protein binding",0.095,0,TRUE
+"lightyellow",188,"ZDHHC18",0.9459,"immune system process",0.000395,26,"intrinsic component of membrane",6.96e-05,14,"transmembrane signaling receptor activity",0.0457,3,TRUE
+"magenta",368,"L3MBTL1",0.9364,"spinal cord development",0.588,0,"cation channel complex",0.0741,0,"phospholipase activity",0.985,0,FALSE
+"maroon",63,"ARPC1B",0.8689,"activation of cysteine-type endopeptidase activity",0.3,0,"azurophil granule membrane",0.877,0,"LRR domain binding",0.622,0,FALSE
+"mediumorchid",45,"SCARNA2",0.8385,"mitochondrial translation",1,0,"mitochondrion",1,0,"structural constituent of ribosome",1,0,FALSE
+"mediumpurple2",35,"SMPD3",0.9013,"immune system process",0.0794,0,"integral component of plasma membrane",0.111,0,"transmembrane signaling receptor activity",0.00232,4,TRUE
+"mediumpurple3",96,"COPA",0.9337,"platelet aggregation",0.00241,155,"vesicle",2.74e-09,101,"identical protein binding",0.000158,21,TRUE
+"midnightblue",240,"SYNCRIP",0.9397,"RNA processing",0.00109,15,"membrane-enclosed lumen",1.45e-07,21,"ATP-dependent chromatin remodeler activity",0.0056,27,TRUE
+"navajowhite2",64,"TOP2B",0.9406,"innate immune response",0.764,0,"protein-containing complex",0.103,0,"ATP-dependent activity, acting on DNA",0.0842,0,FALSE
+"orange",144,"NFAT5",0.942,"Rac protein signal transduction",1,0,"focal adhesion",1,0,"poly(A) binding",1,0,FALSE
+"orangered3",35,"CCT3",0.9221,"chaperone-mediated protein folding",0.108,0,"extracellular exosome",0.00646,8,"protein folding chaperone",0.216,0,TRUE
+"orangered4",99,"PRPF8",0.9544,"biological_process",0.201,0,"intracellular organelle",0.000303,20,"nucleic acid binding",0.000197,13,TRUE
+"paleturquoise",117,"NCOA2",0.9404,"response to chemical",0.000502,81,"cell periphery",0.0306,11,"protein dimerization activity",0.276,0,TRUE
+"palevioletred3",66,"SIPA1",0.9232,"immune response",0.0295,8,"secretory granule",2e-05,52,"acyltransferase activity, transferring groups other than amino-acyl groups",0.0364,5,TRUE
+"pink",372,"VILL",0.9064,"ATP transport",1,0,"ciliary rootlet",1,0,"organophosphate ester transmembrane transporter activity",0.597,0,FALSE
+"plum",36,"TMEM59",0.9339,"regulation of intracellular pH",1,0,"proton-transporting V-type ATPase complex",0.0154,1,"pyrophosphate hydrolysis-driven proton transmembrane transporter activity",0.00352,5,TRUE
+"plum1",104,"KDM1A",0.9041,"RNA processing",0.00303,20,"protein-containing complex",1.95e-06,27,"RNA binding",1.88e-11,31,TRUE
+"plum2",69,"PPP4C",0.9288,"biological_process",0.0166,2,"intracellular anatomical structure",6.34e-05,24,"binding",0.000211,7,TRUE
+"purple",349,"SPCS3",0.9581,"protein targeting to membrane",0.0295,14,"intracellular anatomical structure",0.00249,17,"ribonucleoside triphosphate phosphatase activity",0.0198,11,TRUE
+"red",430,"ADIPOR1",0.9514,"gas transport",4.49e-07,66,"cytosol",2.58e-06,3,"oxidoreductase activity, acting on peroxide as acceptor",1.46e-05,9,TRUE
+"royalblue",183,"RAB8B",0.9531,"response to increased oxygen levels",0.425,0,"endomembrane system",0.0613,0,"GDP binding",1,0,FALSE
+"saddlebrown",129,"APRT",0.8685,"protein-containing complex organization",0.000686,20,"mitochondrial protein-containing complex",0.00136,39,"translation initiation factor activity",0.000477,7,TRUE
+"salmon",269,"ARFRP1",0.92,"biological_process",7.47e-05,8,"cellular_component",2.4e-07,3,"molecular_function",1e-07,5,TRUE
+"salmon4",67,"IPO9",0.8995,"positive regulation of cell adhesion mediated by integrin",1,0,"brush border membrane",1,0,"poly(U) RNA binding",1,0,FALSE
+"sienna3",109,"RP5-1057J7.6",0.8987,"sensory perception of bitter taste",0.00476,3,"ciliary membrane",0.771,0,"G protein-coupled receptor activity",1,0,TRUE
+"skyblue",136,"AP3D1",0.907,"biological_process",1.43e-05,72,"cellular_component",0.000105,32,"molecular_function",0.001,4,TRUE
+"skyblue1",38,"EVL",0.9231,"positive T cell selection",1,0,"side of membrane",1,0,"signaling receptor complex adaptor activity",1,0,FALSE
+"skyblue2",43,"AC144521.1",0.8231,"regulation of receptor binding",1,0,"T cell receptor complex",1,0,"S-adenosyl-L-methionine binding",0.845,0,FALSE
+"skyblue3",105,"LTBP1",0.9239,"blood coagulation",1.2e-08,166,"platelet alpha granule",4.05e-15,61,"integrin binding",0.000184,19,TRUE
+"steelblue",117,"DOCK11",0.9439,"establishment of sister chromatid cohesion",0.0188,1,"extrinsic component of membrane",0.102,0,"calcium-dependent phospholipid binding",0.0248,1,TRUE
+"tan",315,"SLC19A1",0.9445,"multicellular organismal homeostasis",0.0639,0,"specific granule lumen",0.00644,4,"phosphotransferase activity, alcohol group as acceptor",0.0321,3,TRUE
+"thistle1",68,"FAM129C",0.8893,"B cell activation",2.73e-13,33,"integral component of plasma membrane",2.62e-08,11,"transmembrane signaling receptor activity",0.000146,3,TRUE
+"thistle2",68,"VASP",0.927,"leukocyte migration",0.000194,3,"integral component of membrane",0.022,14,"binding",0.0209,1,TRUE
+"turquoise",1145,"MRPL50",0.9423,"regulation of transcription by RNA polymerase II",2.82e-14,33,"nucleus",1.97e-07,3,"DNA-binding transcription factor activity",7.56e-39,17,TRUE
+"violet",117,"ATR",0.9353,"biological_process",0.00566,15,"chromosome, telomeric region",0.000311,21,"catalytic activity, acting on a nucleic acid",0.000762,34,TRUE
+"white",136,"USP32",0.9443,"positive regulation of protein phosphorylation",7.96e-05,120,"plasma membrane",0.000612,36,"phosphotransferase activity, alcohol group as acceptor",0.0352,5,TRUE
+"yellow",542,"FAM49B",0.955,"positive regulation of cytokine production",0.00402,124,"cytoplasmic vesicle",5.19e-16,54,"ubiquitin protein ligase binding",0.0186,8,TRUE
+"yellow4",41,"MT-ND3",0.9369,"aerobic electron transport chain",2.74e-10,64,"respiratory chain complex",2.17e-11,30,"oxidoreduction-driven active transmembrane transporter activity",5.19e-12,29,TRUE
+"yellowgreen",109,"MTA2",0.9412,"biological_process",0.000396,11,"membrane-bounded organelle",1.83e-09,39,"catalytic activity",7.05e-07,32,TRUE

@@ -902,3 +902,10 @@ Zsummary range across 5 tobacco imputations (sensitivity, 1 draw each):
 
 5. **The exception lives in findings/, not here.** One module survives adjustment for cell composition -- see findings/2026-11-09-eosinophil-module-survives-composition.md. This row reads preservation results only and cannot see it.
 
+
+## 2026-12-05 additions (iMac)
+
+| item | result | evidence | finding |
+|:--|:--|--:|:--|
+| corr-005 (Pearson vs bicor) | Preservation summary unchanged: gold last 20/20 draws, nolith-vs-lith Spearman 0.92 (bicor 0.95). Partitions agree only partly: ARI 0.36, grey 504 vs 8 | 19/25 | `findings/2026-11-05-corr005-pearson-sensitivity.md` |
+| ann-044 + analyses/020 | 33-module colour names do not map to the 71-module network: 5/165 old hubs sit in the same-coloured module, and old darkturquoise/darkred share 0 genes with their namesakes. 23/26 old significant top terms are FDR<0.05 in some new module. Ribosomal = lightgreen/cyan, erythrocyte = red | 18/25 | `findings/2026-12-05-ann044-annotation-on-current-network.md` |

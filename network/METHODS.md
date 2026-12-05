@@ -2496,3 +2496,41 @@ First launch failed in 3 s: `corFnc="pearson"` is not a function for `pickSoftTh
 
 ## 2026-11-05 — corr-006 script fix (Spearman)
 First attempt failed in 5 s: `corFnc="spearman"` is not a function WGCNA can resolve. Spearman is now implemented as Pearson (`cor`) on per-gene ranks across samples, ranked within each dataset (reference, nolith, each draw's 74-sample test set); `blockwiseModules` uses `corType="pearson"`. Spec, draw count and seeds unchanged. Row is PARTIAL with no results, so no scores affected.
+
+## 2026-12-05 — iMac session after a 26-day outage; queue had already drained on the cluster
+No iMac session ran from 2026-11-08T20:05Z to 2026-12-05T02:35Z (`cron.log`: every wake
+skipped with "NETWORK DOWN"). On resume the local checkout was 20+ commits behind `origin/main`.
+Before that was noticed, `chain.sh` resumed ref-002 locally (control draw 11/20). The remote
+queue was 67/67 DONE, with ref-002, ref-004, corr-006, net-007, net-008 and ann-044 all finished on
+the cluster on 9–15 Nov. The local run was duplicate work, so it was stopped. The local commit was
+discarded (it survives in the reflog) and the checkout reset to `origin/main`. No local result
+replaced a cluster result. Lesson: **`git fetch` and compare with `origin/main` before claiming
+any row**. The iMac driver does not do this.
+
+## 2026-12-05 — corr-005 written up
+corr-005 had results but no finding. `network/scripts/analyze_corr005.R` computes the summary
+plus Pearson-vs-bicor partition agreement (ARI 0.36; Pearson grey 504 vs bicor 8). The bicor
+cache's `moduleColors` are unnamed and were taken in `load_project()` gene order. The cluster's
+`runs/ann-044/reference_gene_modules.csv` later confirmed that order (100% match).
+Scored E=19/25, I=5.
+
+## 2026-12-05 — analyses/020-annotation-old-fragments (supplement to ann-044)
+Drafted as an ann-044 script before the cluster result was known. A first test run gave Jaccard = 1
+for every old/new pair. That exposed the input defect: `mod-000-resolution/labels_p12_ds4.rds`
+now holds the 71-module partition, and the old one is unrecoverable (gitignored .rds). That test
+output was deleted. The comparison was redesigned around the surviving fragments (full lists for
+old darkturquoise/darkred, top-5 hubs per old module, old GO tables). The "survives" rule changed
+from same-name Jaccard>=0.5 to three reported tiers: term FDR<0.05 in the same-named module, in
+the hub-majority module, and in any module. It changed because the Jaccard input does not exist,
+not because of a result, and was fixed before the reported run. The cluster's ann-044 already
+exists, so this was moved to `analyses/020`, leaving the cluster's ann-044 outputs untouched.
+Annotation release: iMac org.Hs.eg.db/GO.db 3.16 (same as 012); cluster Bioconductor 3.20.
+Term sizes differ between releases, which explains 47 vs 48 modules with an FDR<0.05 term.
+
+## 2026-12-05 — queue not topped up (deliberate departure from the standing prompt)
+The standing prompt says to top the queue up with invented experiments when the catalogue is
+exhausted. Not done. The arm was explicitly closed out by its owner on 2026-11-15 ("close out the
+arm — queue 62/62"), and bulk compute now runs on the cluster through `network/cluster/`. Rows
+added to the iMac queue would run against a stale-prone checkout and push `queue.tsv` edits that
+race the cluster's. That is the failure this session just hit. Candidate follow-ups are listed in
+`NEXT_STEPS.md` for the owner to queue where they choose.
